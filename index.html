@@ -1992,3 +1992,20 @@
 </body>
 </html>
 
+<div id="live-viewers-badge" style="display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:10px;background:#121629;color:#ffffff;font-family:inherit;font-size:14px;border:1px solid rgba(124,92,255,0.45);box-shadow:0 4px 14px rgba(0,0,0,0.12);">
+  <span style="width:9px;height:9px;border-radius:50%;background:#22c55e;display:inline-block;"></span>
+  <span><strong id="viewers-count">50</strong> يشاهدون المتجر الآن</span>
+</div>
+
+<script>
+  (function () {
+    const el = document.getElementById("viewers-count");
+    if (!el) return;
+    let current = 50;
+    setInterval(() => {
+      const delta = Math.floor(Math.random() * 5) - 2; // تغير طفيف بين -2 و +2
+      current = Math.max(25, Math.min(85, current + delta));
+      el.textContent = current;
+    }, 5000);
+  })();
+</script>
