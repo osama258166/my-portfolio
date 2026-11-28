@@ -1992,96 +1992,150 @@
 </body>
 </html>
 
-<div class="os-pop-trigger-wrap">
-  <button
-    type="button"
-    class="os-pop-cta"
-    id="os-pop-open-btn"
-    aria-haspopup="dialog"
-    aria-controls="os-pop-modal"
-  >
-    <span class="os-pop-shine"></span>
-    <span class="os-pop-icon">⚡</span>
-    <span class="os-pop-label">اضغط واحصل على خصم الباقات</span>
-    <span class="os-pop-tag">خصم فوري</span>
-  </button>
-</div>
+<div class="os-bar-wrapper" role="region" aria-label="شريط العروض والمشاهدات">
+  <div class="os-bar-inner">
+    <!-- جزء عداد المشاهدين -->
+    <div class="os-bar-live">
+      <span class="os-bar-dot"></span>
+      <span>
+        <strong id="os-bar-viewers">50</strong> يشاهدون المتجر الآن
+      </span>
+    </div>
 
-<!-- النافذة المنبثقة -->
-<div
-  class="os-pop-backdrop"
-  id="os-pop-modal"
-  role="dialog"
-  aria-modal="true"
-  aria-labelledby="os-pop-title"
-  hidden
->
-  <div class="os-pop-card">
+    <!-- فاصل خفيف -->
+    <span class="os-bar-divider" aria-hidden="true">|</span>
+
+    <!-- زر فتح نافذة خصم الباقات -->
     <button
       type="button"
-      class="os-pop-close"
-      id="os-pop-close-btn"
+      class="os-bar-cta"
+      id="os-bar-open-btn"
+      aria-haspopup="dialog"
+      aria-controls="os-bar-modal"
+    >
+      <span class="os-bar-shine"></span>
+      <span class="os-bar-bolt">⚡</span>
+      <span>اضغط واحصل على خصم الباقات</span>
+      <span class="os-bar-pill">عرض خاص</span>
+    </button>
+  </div>
+</div>
+
+<!-- النافذة المنبثقة لكود الخصم -->
+<div
+  class="os-bar-backdrop"
+  id="os-bar-modal"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="os-bar-modal-title"
+  hidden
+>
+  <div class="os-bar-card">
+    <button
+      type="button"
+      class="os-bar-close"
+      id="os-bar-close-btn"
       aria-label="إغلاق النافذة"
     >
       ✕
     </button>
 
-    <div class="os-pop-badge-top">عرض الباقات الخاص</div>
-    <h3 class="os-pop-title" id="os-pop-title">احصل على خصم إضافي على الباقات</h3>
-    <p class="os-pop-desc">
-      انسخ كود الخصم التالي وطبّقه عند إتمام الطلب للاستفادة من خصم الباقات:
+    <div class="os-bar-badge">خصم الباقات الحصري</div>
+    <h3 class="os-bar-title" id="os-bar-modal-title">احصل على خصم الباقات الآن</h3>
+    <p class="os-bar-desc">
+      انسخ الكود التالي واستخدمه في سلة المشتريات عند اختيار الباقات:
     </p>
 
-    <div class="os-pop-code-box">
-      <span class="os-pop-code-value" id="os-pop-coupon-code">BUNDLE20</span>
-      <button
-        type="button"
-        class="os-pop-copy-btn"
-        id="os-pop-copy-btn"
-      >
+    <div class="os-bar-code-row">
+      <span class="os-bar-code-text" id="os-bar-coupon">BUNDLE20</span>
+      <button type="button" class="os-bar-copy" id="os-bar-copy-btn">
         نسخ الكود
       </button>
     </div>
 
-    <div class="os-pop-feedback" id="os-pop-feedback" aria-live="polite"></div>
+    <div class="os-bar-msg" id="os-bar-msg" aria-live="polite"></div>
   </div>
 </div>
 
 <style>
-  .os-pop-trigger-wrap {
-    margin: 14px 0;
+  .os-bar-wrapper {
+    width: 100%;
+    background: linear-gradient(90deg, #0d1226 0%, #171f42 50%, #0d1226 100%);
+    color: #ffffff;
+    border-bottom: 1.5px solid rgba(124, 58, 237, 0.45);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.16);
+    padding: 10px 16px;
+    font-family: inherit;
+    box-sizing: border-box;
   }
 
-  .os-pop-cta {
+  .os-bar-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+
+  .os-bar-live {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 16px;
+    font-weight: 600;
+    animation: osBarGentlePulse 3s ease-in-out infinite;
+  }
+
+  .os-bar-live strong {
+    font-size: 18px;
+    font-weight: 800;
+    color: #7dd3fc;
+    margin-inline-end: 3px;
+  }
+
+  .os-bar-dot {
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    background: #22c55e;
+    flex-shrink: 0;
+    box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.75);
+    animation: osBarDotRing 1.8s infinite;
+  }
+
+  .os-bar-divider {
+    color: rgba(255, 255, 255, 0.25);
+    font-size: 18px;
+    user-select: none;
+  }
+
+  .os-bar-cta {
     position: relative;
     overflow: hidden;
     display: inline-flex;
     align-items: center;
-    gap: 12px;
-    padding: 14px 24px;
+    gap: 10px;
+    padding: 9px 18px;
     border: none;
-    border-radius: 14px;
+    border-radius: 11px;
     cursor: pointer;
-    background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 55%, #2563eb 100%);
+    background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 60%, #2563eb 100%);
     color: #ffffff;
     font-family: inherit;
-    font-size: 17px;
+    font-size: 15.5px;
     font-weight: 700;
-    box-shadow: 0 10px 25px rgba(79, 70, 229, 0.35);
-    animation: osPopFloat 2.6s ease-in-out infinite;
-    transition: transform 0.22s ease, box-shadow 0.22s ease;
+    box-shadow: 0 6px 18px rgba(124, 58, 237, 0.35);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
   }
 
-  .os-pop-cta:hover {
-    transform: translateY(-3px) scale(1.03);
-    box-shadow: 0 14px 32px rgba(124, 58, 237, 0.45);
+  .os-bar-cta:hover {
+    transform: translateY(-1px) scale(1.02);
+    box-shadow: 0 8px 22px rgba(124, 58, 237, 0.48);
   }
 
-  .os-pop-cta:active {
-    transform: scale(0.98);
-  }
-
-  .os-pop-shine {
+  .os-bar-shine {
     position: absolute;
     top: 0;
     left: -120%;
@@ -2094,56 +2148,55 @@
       transparent
     );
     transform: skewX(-20deg);
-    animation: osPopSweep 3.4s infinite;
+    animation: osBarShineMove 3.2s infinite;
     pointer-events: none;
   }
 
-  .os-pop-icon {
-    font-size: 20px;
-    line-height: 1;
-    animation: osPopWiggle 1.8s ease-in-out infinite;
+  .os-bar-bolt {
+    font-size: 17px;
+    animation: osBarBoltMove 1.7s ease-in-out infinite;
   }
 
-  .os-pop-tag {
+  .os-bar-pill {
     background: rgba(255, 255, 255, 0.18);
-    padding: 4px 10px;
+    padding: 3px 9px;
     border-radius: 999px;
-    font-size: 13px;
+    font-size: 12px;
     font-weight: 700;
   }
 
-  /* الخلفية والنافذة المنبثقة */
-  .os-pop-backdrop {
+  /* النافذة المنبثقة */
+  .os-bar-backdrop {
     position: fixed;
     inset: 0;
-    z-index: 99999;
+    z-index: 999999;
     display: flex;
     align-items: center;
     justify-content: center;
     padding: 18px;
-    background: rgba(10, 14, 28, 0.68);
+    background: rgba(9, 13, 26, 0.72);
     backdrop-filter: blur(4px);
   }
 
-  .os-pop-backdrop[hidden] {
+  .os-bar-backdrop[hidden] {
     display: none;
   }
 
-  .os-pop-card {
+  .os-bar-card {
     position: relative;
     width: 100%;
-    max-width: 420px;
+    max-width: 410px;
     background: #12172e;
     color: #ffffff;
-    border: 1.5px solid rgba(139, 92, 246, 0.45);
+    border: 1.5px solid rgba(139, 92, 246, 0.5);
     border-radius: 18px;
     padding: 26px 22px;
     text-align: center;
-    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
-    animation: osPopScaleIn 0.22s ease-out;
+    box-shadow: 0 22px 55px rgba(0, 0, 0, 0.5);
+    animation: osBarPopIn 0.2s ease-out;
   }
 
-  .os-pop-close {
+  .os-bar-close {
     position: absolute;
     top: 14px;
     left: 14px;
@@ -2156,14 +2209,13 @@
     font-size: 16px;
     cursor: pointer;
     line-height: 1;
-    transition: background 0.2s ease;
   }
 
-  .os-pop-close:hover {
+  .os-bar-close:hover {
     background: rgba(239, 68, 68, 0.85);
   }
 
-  .os-pop-badge-top {
+  .os-bar-badge {
     display: inline-block;
     padding: 5px 12px;
     border-radius: 999px;
@@ -2174,32 +2226,31 @@
     margin-bottom: 10px;
   }
 
-  .os-pop-title {
+  .os-bar-title {
     margin: 0 0 8px;
     font-size: 20px;
     font-weight: 800;
-    color: #ffffff;
   }
 
-  .os-pop-desc {
+  .os-bar-desc {
     margin: 0 0 18px;
     font-size: 14px;
     line-height: 1.6;
     color: #cbd5e1;
   }
 
-  .os-pop-code-box {
+  .os-bar-code-row {
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 10px;
     padding: 10px 12px;
     border-radius: 12px;
-    background: #0b0f1f;
+    background: #0a0e1d;
     border: 1.5px dashed rgba(56, 189, 248, 0.65);
   }
 
-  .os-pop-code-value {
+  .os-bar-code-text {
     font-family: monospace;
     font-size: 18px;
     font-weight: 800;
@@ -2208,7 +2259,7 @@
     padding-inline-start: 6px;
   }
 
-  .os-pop-copy-btn {
+  .os-bar-copy {
     border: none;
     border-radius: 9px;
     padding: 9px 16px;
@@ -2218,15 +2269,13 @@
     font-size: 14px;
     font-weight: 800;
     cursor: pointer;
-    transition: transform 0.15s ease, background 0.2s ease;
   }
 
-  .os-pop-copy-btn:hover {
+  .os-bar-copy:hover {
     background: #4ade80;
-    transform: translateY(-1px);
   }
 
-  .os-pop-feedback {
+  .os-bar-msg {
     min-height: 22px;
     margin-top: 10px;
     font-size: 13px;
@@ -2234,16 +2283,28 @@
     color: #4ade80;
   }
 
-  @keyframes osPopFloat {
-    0%, 100% {
-      transform: translateY(0);
+  @keyframes osBarDotRing {
+    0% {
+      box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.75);
     }
-    50% {
-      transform: translateY(-4px);
+    70% {
+      box-shadow: 0 0 0 9px rgba(34, 197, 94, 0);
+    }
+    100% {
+      box-shadow: 0 0 0 0 rgba(34, 197, 94, 0);
     }
   }
 
-  @keyframes osPopSweep {
+  @keyframes osBarGentlePulse {
+    0%, 100% {
+      transform: scale(1);
+    }
+    50% {
+      transform: scale(1.015);
+    }
+  }
+
+  @keyframes osBarShineMove {
     0% {
       left: -120%;
     }
@@ -2252,7 +2313,7 @@
     }
   }
 
-  @keyframes osPopWiggle {
+  @keyframes osBarBoltMove {
     0%, 100% {
       transform: rotate(0deg) scale(1);
     }
@@ -2261,7 +2322,7 @@
     }
   }
 
-  @keyframes osPopScaleIn {
+  @keyframes osBarPopIn {
     from {
       opacity: 0;
       transform: scale(0.92);
@@ -2272,31 +2333,50 @@
     }
   }
 
-  @media (max-width: 600px) {
-    .os-pop-cta {
-      font-size: 15px;
-      padding: 12px 18px;
+  @media (max-width: 680px) {
+    .os-bar-divider {
+      display: none;
     }
-    .os-pop-code-value {
+    .os-bar-inner {
+      gap: 10px;
+    }
+    .os-bar-live {
+      font-size: 14.5px;
+    }
+    .os-bar-live strong {
       font-size: 16px;
+    }
+    .os-bar-cta {
+      font-size: 14px;
+      padding: 8px 14px;
     }
   }
 </style>
 
 <script>
   (function () {
-    const openBtn = document.getElementById("os-pop-open-btn");
-    const modal = document.getElementById("os-pop-modal");
-    const closeBtn = document.getElementById("os-pop-close-btn");
-    const copyBtn = document.getElementById("os-pop-copy-btn");
-    const codeEl = document.getElementById("os-pop-coupon-code");
-    const feedbackEl = document.getElementById("os-pop-feedback");
+    const viewersEl = document.getElementById("os-bar-viewers");
+    const openBtn = document.getElementById("os-bar-open-btn");
+    const modal = document.getElementById("os-bar-modal");
+    const closeBtn = document.getElementById("os-bar-close-btn");
+    const copyBtn = document.getElementById("os-bar-copy-btn");
+    const couponEl = document.getElementById("os-bar-coupon");
+    const msgEl = document.getElementById("os-bar-msg");
 
-    if (!openBtn || !modal || !closeBtn || !copyBtn || !codeEl) return;
+    if (viewersEl) {
+      let current = 50;
+      setInterval(function () {
+        const delta = Math.floor(Math.random() * 5) - 2;
+        current = Math.max(28, Math.min(90, current + delta));
+        viewersEl.textContent = current;
+      }, 4500);
+    }
+
+    if (!openBtn || !modal || !closeBtn || !copyBtn || !couponEl) return;
 
     function openModal() {
       modal.hidden = false;
-      if (feedbackEl) feedbackEl.textContent = "";
+      if (msgEl) msgEl.textContent = "";
     }
 
     function closeModal() {
@@ -2315,28 +2395,28 @@
     });
 
     copyBtn.addEventListener("click", function () {
-      const text = codeEl.textContent.trim();
+      const code = couponEl.textContent.trim();
       if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(text).then(function () {
-          if (feedbackEl) feedbackEl.textContent = "تم نسخ كود الخصم بنجاح ✓";
+        navigator.clipboard.writeText(code).then(function () {
+          if (msgEl) msgEl.textContent = "تم نسخ كود الخصم بنجاح ✓";
         }).catch(function () {
-          fallbackCopy(text);
+          fallbackCopy(code);
         });
       } else {
-        fallbackCopy(text);
+        fallbackCopy(code);
       }
     });
 
-    function fallbackCopy(text) {
+    function fallbackCopy(code) {
       const temp = document.createElement("textarea");
-      temp.value = text;
+      temp.value = code;
       document.body.appendChild(temp);
       temp.select();
       try {
         document.execCommand("copy");
-        if (feedbackEl) feedbackEl.textContent = "تم نسخ كود الخصم بنجاح ✓";
+        if (msgEl) msgEl.textContent = "تم نسخ كود الخصم بنجاح ✓";
       } catch (err) {
-        if (feedbackEl) feedbackEl.textContent = "انسخ الكود يدويًا: " + text;
+        if (msgEl) msgEl.textContent = "انسخ الكود يدويًا: " + code;
       }
       document.body.removeChild(temp);
     }
