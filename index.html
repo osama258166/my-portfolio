@@ -1992,84 +1992,88 @@
 </body>
 </html>
 
-<div class="os-bar-wrapper" role="region" aria-label="شريط العروض والمشاهدات">
-  <div class="os-bar-inner">
-    <!-- جزء عداد المشاهدين -->
-    <div class="os-bar-live">
-      <span class="os-bar-dot"></span>
+<div class="os-topfixed-bar" id="os-topfixed-bar" role="region" aria-label="شريط العروض العلوي">
+  <div class="os-topfixed-inner">
+    <!-- عداد المشاهدين المتحرك -->
+    <div class="os-topfixed-live">
+      <span class="os-topfixed-dot"></span>
       <span>
-        <strong id="os-bar-viewers">50</strong> يشاهدون المتجر الآن
+        <strong id="os-topfixed-viewers">50</strong> يشاهدون المتجر الآن
       </span>
     </div>
 
-    <!-- فاصل خفيف -->
-    <span class="os-bar-divider" aria-hidden="true">|</span>
+    <span class="os-topfixed-sep" aria-hidden="true">|</span>
 
-    <!-- زر فتح نافذة خصم الباقات -->
+    <!-- زر خصم الباقات -->
     <button
       type="button"
-      class="os-bar-cta"
-      id="os-bar-open-btn"
+      class="os-topfixed-cta"
+      id="os-topfixed-open-btn"
       aria-haspopup="dialog"
-      aria-controls="os-bar-modal"
+      aria-controls="os-topfixed-modal"
     >
-      <span class="os-bar-shine"></span>
-      <span class="os-bar-bolt">⚡</span>
+      <span class="os-topfixed-shine"></span>
+      <span class="os-topfixed-bolt">⚡</span>
       <span>اضغط واحصل على خصم الباقات</span>
-      <span class="os-bar-pill">عرض خاص</span>
+      <span class="os-topfixed-tag">عرض خاص</span>
     </button>
   </div>
 </div>
 
 <!-- النافذة المنبثقة لكود الخصم -->
 <div
-  class="os-bar-backdrop"
-  id="os-bar-modal"
+  class="os-topfixed-backdrop"
+  id="os-topfixed-modal"
   role="dialog"
   aria-modal="true"
-  aria-labelledby="os-bar-modal-title"
+  aria-labelledby="os-topfixed-title"
   hidden
 >
-  <div class="os-bar-card">
+  <div class="os-topfixed-card">
     <button
       type="button"
-      class="os-bar-close"
-      id="os-bar-close-btn"
+      class="os-topfixed-close"
+      id="os-topfixed-close-btn"
       aria-label="إغلاق النافذة"
     >
       ✕
     </button>
 
-    <div class="os-bar-badge">خصم الباقات الحصري</div>
-    <h3 class="os-bar-title" id="os-bar-modal-title">احصل على خصم الباقات الآن</h3>
-    <p class="os-bar-desc">
-      انسخ الكود التالي واستخدمه في سلة المشتريات عند اختيار الباقات:
+    <div class="os-topfixed-badge">خصم الباقات الحصري</div>
+    <h3 class="os-topfixed-title" id="os-topfixed-title">احصل على خصم الباقات الآن</h3>
+    <p class="os-topfixed-desc">
+      انسخ كود الخصم التالي وطبّقه عند إتمام الطلب للاستفادة من خصم الباقات:
     </p>
 
-    <div class="os-bar-code-row">
-      <span class="os-bar-code-text" id="os-bar-coupon">BUNDLE20</span>
-      <button type="button" class="os-bar-copy" id="os-bar-copy-btn">
+    <div class="os-topfixed-code-box">
+      <span class="os-topfixed-code" id="os-topfixed-coupon">BUNDLE20</span>
+      <button type="button" class="os-topfixed-copy" id="os-topfixed-copy-btn">
         نسخ الكود
       </button>
     </div>
 
-    <div class="os-bar-msg" id="os-bar-msg" aria-live="polite"></div>
+    <div class="os-topfixed-msg" id="os-topfixed-msg" aria-live="polite"></div>
   </div>
 </div>
 
 <style>
-  .os-bar-wrapper {
-    width: 100%;
-    background: linear-gradient(90deg, #0d1226 0%, #171f42 50%, #0d1226 100%);
+  .os-topfixed-bar {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    z-index: 2147483647 !important;
+    background: linear-gradient(90deg, #0c1124 0%, #182147 50%, #0c1124 100%);
     color: #ffffff;
-    border-bottom: 1.5px solid rgba(124, 58, 237, 0.45);
-    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.16);
+    border-bottom: 1.5px solid rgba(139, 92, 246, 0.55);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
     padding: 10px 16px;
     font-family: inherit;
     box-sizing: border-box;
   }
 
-  .os-bar-inner {
+  .os-topfixed-inner {
     max-width: 1280px;
     margin: 0 auto;
     display: flex;
@@ -2079,39 +2083,39 @@
     gap: 14px;
   }
 
-  .os-bar-live {
+  .os-topfixed-live {
     display: inline-flex;
     align-items: center;
     gap: 9px;
     font-size: 16px;
     font-weight: 600;
-    animation: osBarGentlePulse 3s ease-in-out infinite;
+    animation: osTopPulse 3s ease-in-out infinite;
   }
 
-  .os-bar-live strong {
+  .os-topfixed-live strong {
     font-size: 18px;
     font-weight: 800;
     color: #7dd3fc;
     margin-inline-end: 3px;
   }
 
-  .os-bar-dot {
+  .os-topfixed-dot {
     width: 11px;
     height: 11px;
     border-radius: 50%;
     background: #22c55e;
     flex-shrink: 0;
     box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.75);
-    animation: osBarDotRing 1.8s infinite;
+    animation: osTopDotRing 1.8s infinite;
   }
 
-  .os-bar-divider {
+  .os-topfixed-sep {
     color: rgba(255, 255, 255, 0.25);
     font-size: 18px;
     user-select: none;
   }
 
-  .os-bar-cta {
+  .os-topfixed-cta {
     position: relative;
     overflow: hidden;
     display: inline-flex;
@@ -2130,12 +2134,12 @@
     transition: transform 0.2s ease, box-shadow 0.2s ease;
   }
 
-  .os-bar-cta:hover {
+  .os-topfixed-cta:hover {
     transform: translateY(-1px) scale(1.02);
     box-shadow: 0 8px 22px rgba(124, 58, 237, 0.48);
   }
 
-  .os-bar-shine {
+  .os-topfixed-shine {
     position: absolute;
     top: 0;
     left: -120%;
@@ -2148,16 +2152,16 @@
       transparent
     );
     transform: skewX(-20deg);
-    animation: osBarShineMove 3.2s infinite;
+    animation: osTopShine 3.2s infinite;
     pointer-events: none;
   }
 
-  .os-bar-bolt {
+  .os-topfixed-bolt {
     font-size: 17px;
-    animation: osBarBoltMove 1.7s ease-in-out infinite;
+    animation: osTopBolt 1.7s ease-in-out infinite;
   }
 
-  .os-bar-pill {
+  .os-topfixed-tag {
     background: rgba(255, 255, 255, 0.18);
     padding: 3px 9px;
     border-radius: 999px;
@@ -2166,10 +2170,10 @@
   }
 
   /* النافذة المنبثقة */
-  .os-bar-backdrop {
-    position: fixed;
-    inset: 0;
-    z-index: 999999;
+  .os-topfixed-backdrop {
+    position: fixed !important;
+    inset: 0 !important;
+    z-index: 2147483647 !important;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -2178,11 +2182,11 @@
     backdrop-filter: blur(4px);
   }
 
-  .os-bar-backdrop[hidden] {
-    display: none;
+  .os-topfixed-backdrop[hidden] {
+    display: none !important;
   }
 
-  .os-bar-card {
+  .os-topfixed-card {
     position: relative;
     width: 100%;
     max-width: 410px;
@@ -2193,10 +2197,10 @@
     padding: 26px 22px;
     text-align: center;
     box-shadow: 0 22px 55px rgba(0, 0, 0, 0.5);
-    animation: osBarPopIn 0.2s ease-out;
+    animation: osTopPopIn 0.2s ease-out;
   }
 
-  .os-bar-close {
+  .os-topfixed-close {
     position: absolute;
     top: 14px;
     left: 14px;
@@ -2211,11 +2215,11 @@
     line-height: 1;
   }
 
-  .os-bar-close:hover {
+  .os-topfixed-close:hover {
     background: rgba(239, 68, 68, 0.85);
   }
 
-  .os-bar-badge {
+  .os-topfixed-badge {
     display: inline-block;
     padding: 5px 12px;
     border-radius: 999px;
@@ -2226,20 +2230,20 @@
     margin-bottom: 10px;
   }
 
-  .os-bar-title {
+  .os-topfixed-title {
     margin: 0 0 8px;
     font-size: 20px;
     font-weight: 800;
   }
 
-  .os-bar-desc {
+  .os-topfixed-desc {
     margin: 0 0 18px;
     font-size: 14px;
     line-height: 1.6;
     color: #cbd5e1;
   }
 
-  .os-bar-code-row {
+  .os-topfixed-code-box {
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -2250,7 +2254,7 @@
     border: 1.5px dashed rgba(56, 189, 248, 0.65);
   }
 
-  .os-bar-code-text {
+  .os-topfixed-code {
     font-family: monospace;
     font-size: 18px;
     font-weight: 800;
@@ -2259,7 +2263,7 @@
     padding-inline-start: 6px;
   }
 
-  .os-bar-copy {
+  .os-topfixed-copy {
     border: none;
     border-radius: 9px;
     padding: 9px 16px;
@@ -2271,11 +2275,11 @@
     cursor: pointer;
   }
 
-  .os-bar-copy:hover {
+  .os-topfixed-copy:hover {
     background: #4ade80;
   }
 
-  .os-bar-msg {
+  .os-topfixed-msg {
     min-height: 22px;
     margin-top: 10px;
     font-size: 13px;
@@ -2283,7 +2287,7 @@
     color: #4ade80;
   }
 
-  @keyframes osBarDotRing {
+  @keyframes osTopDotRing {
     0% {
       box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.75);
     }
@@ -2295,7 +2299,7 @@
     }
   }
 
-  @keyframes osBarGentlePulse {
+  @keyframes osTopPulse {
     0%, 100% {
       transform: scale(1);
     }
@@ -2304,7 +2308,7 @@
     }
   }
 
-  @keyframes osBarShineMove {
+  @keyframes osTopShine {
     0% {
       left: -120%;
     }
@@ -2313,7 +2317,7 @@
     }
   }
 
-  @keyframes osBarBoltMove {
+  @keyframes osTopBolt {
     0%, 100% {
       transform: rotate(0deg) scale(1);
     }
@@ -2322,7 +2326,7 @@
     }
   }
 
-  @keyframes osBarPopIn {
+  @keyframes osTopPopIn {
     from {
       opacity: 0;
       transform: scale(0.92);
@@ -2334,34 +2338,43 @@
   }
 
   @media (max-width: 680px) {
-    .os-bar-divider {
+    .os-topfixed-sep {
       display: none;
     }
-    .os-bar-inner {
-      gap: 10px;
+    .os-topfixed-inner {
+      gap: 8px;
     }
-    .os-bar-live {
-      font-size: 14.5px;
-    }
-    .os-bar-live strong {
-      font-size: 16px;
-    }
-    .os-bar-cta {
+    .os-topfixed-live {
       font-size: 14px;
-      padding: 8px 14px;
+    }
+    .os-topfixed-live strong {
+      font-size: 15.5px;
+    }
+    .os-topfixed-cta {
+      font-size: 13.5px;
+      padding: 8px 13px;
     }
   }
 </style>
 
 <script>
   (function () {
-    const viewersEl = document.getElementById("os-bar-viewers");
-    const openBtn = document.getElementById("os-bar-open-btn");
-    const modal = document.getElementById("os-bar-modal");
-    const closeBtn = document.getElementById("os-bar-close-btn");
-    const copyBtn = document.getElementById("os-bar-copy-btn");
-    const couponEl = document.getElementById("os-bar-coupon");
-    const msgEl = document.getElementById("os-bar-msg");
+    const barEl = document.getElementById("os-topfixed-bar");
+    const viewersEl = document.getElementById("os-topfixed-viewers");
+    const openBtn = document.getElementById("os-topfixed-open-btn");
+    const modal = document.getElementById("os-topfixed-modal");
+    const closeBtn = document.getElementById("os-topfixed-close-btn");
+    const copyBtn = document.getElementById("os-topfixed-copy-btn");
+    const couponEl = document.getElementById("os-topfixed-coupon");
+    const msgEl = document.getElementById("os-topfixed-msg");
+
+    function syncTopOffset() {
+      if (!barEl || !document.body) return;
+      document.body.style.paddingTop = barEl.offsetHeight + "px";
+    }
+
+    syncTopOffset();
+    window.addEventListener("resize", syncTopOffset);
 
     if (viewersEl) {
       let current = 50;
