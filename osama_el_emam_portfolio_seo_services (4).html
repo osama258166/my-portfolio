@@ -1,0 +1,1993 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Osama El Emam | أسامة الإمام - مهندس برمجيات و خبير تحسين محركات البحث SEO</title>
+    <meta name="description" content="أسامة الإمام - مهندس برمجيات و خبير تحسين محركات البحث SEO بخبرة +12 عامًا. تطوير مواقع ومتاجر إلكترونية وتصدر نتائج البحث في جدة والسعودية ومصر والإمارات والشرق الأوسط.">
+    
+    <!-- Google Fonts: Cairo, Tajawal & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        cairo: ['Cairo', 'sans-serif'],
+                        tajawal: ['Tajawal', 'sans-serif'],
+                    },
+                    colors: {
+                        darkBg: '#060913',
+                        cardBg: '#0d1326',
+                        accentPurple: '#7c3aed',
+                        accentBlue: '#2563eb',
+                        accentCyan: '#06b6d4',
+                        accentGold: '#f59e0b',
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 6s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'float': 'float 4s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Cairo', 'Tajawal', sans-serif;
+            background-color: #060913;
+            color: #f8fafc;
+            overflow-x: hidden;
+        }
+
+        html[lang="en"] body {
+            font-family: 'Plus Jakarta Sans', 'Cairo', sans-serif;
+        }
+        
+        /* Glassmorphism Utilities */
+        .glass-nav {
+            background: rgba(6, 9, 19, 0.85);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .glass-card {
+            background: linear-gradient(145deg, rgba(17, 24, 39, 0.75) 0%, rgba(13, 19, 38, 0.9) 100%);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .glass-card:hover {
+            border-color: rgba(124, 58, 237, 0.45);
+            transform: translateY(-6px);
+            box-shadow: 0 20px 40px -15px rgba(124, 58, 237, 0.25);
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, #38bdf8 0%, #818cf8 50%, #c084fc 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .gradient-text-gold {
+            background: linear-gradient(135deg, #fde68a 0%, #f59e0b 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-glow {
+            background: radial-gradient(circle at 50% 30%, rgba(124, 58, 237, 0.22) 0%, rgba(37, 99, 235, 0.12) 40%, rgba(6, 9, 19, 0) 75%);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #060913;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1e293b;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #7c3aed;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-purple-600 selection:text-white">
+
+    <!-- Background Ambient Glows -->
+    <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+        <div class="absolute -top-40 -right-40 w-96 h-96 bg-purple-600/20 rounded-full blur-[120px] animate-pulse-slow"></div>
+        <div class="absolute top-1/3 -left-40 w-96 h-96 bg-blue-600/15 rounded-full blur-[130px]"></div>
+        <div class="absolute bottom-10 right-1/4 w-80 h-80 bg-cyan-500/10 rounded-full blur-[110px]"></div>
+    </div>
+
+    <!-- Sticky Navbar -->
+    <header class="fixed top-0 inset-x-0 z-50 glass-nav transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Brand Logo -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-purple-600 via-blue-600 to-cyan-500 flex items-center justify-center text-white font-black text-xl shadow-lg shadow-purple-600/30 group-hover:scale-105 transition-transform">
+                        OE
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-extrabold text-lg sm:text-xl tracking-tight text-white leading-none">أسامة الإمام</span>
+                        <span class="text-xs font-semibold text-cyan-400 tracking-wider mt-1" dir="ltr">Osama El Emam</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center gap-6 text-sm font-bold text-slate-300">
+                    <a href="#home" onclick="showMainView('home')" data-i18n="nav_home" class="hover:text-white transition-colors py-2">الرئيسية</a>
+                    <a href="#about" onclick="showMainView('about')" data-i18n="nav_about" class="hover:text-white transition-colors py-2">من أنا</a>
+                    <a href="#services" onclick="showMainView('services')" data-i18n="nav_services" class="hover:text-white transition-colors py-2">خدماتي</a>
+                    <a href="#portfolio" onclick="showMainView('portfolio')" data-i18n="nav_portfolio" class="hover:text-white transition-colors py-2">أعمالي</a>
+                    <a href="#testimonials" onclick="showMainView('testimonials')" data-i18n="nav_testimonials" class="hover:text-white transition-colors py-2">آراء العملاء</a>
+                    <button type="button" onclick="openBlogView()" class="hover:text-cyan-400 transition-colors py-2 flex items-center gap-1.5 cursor-pointer">
+                        <span data-i18n="nav_blog">المدونة</span>
+                        <span data-i18n="nav_blog_badge" class="px-1.5 py-0.5 text-[10px] rounded bg-purple-600/30 text-purple-300 border border-purple-500/30">مقالات</span>
+                    </button>
+                    <a href="#contact" onclick="showMainView('contact')" data-i18n="nav_contact" class="hover:text-white transition-colors py-2">تواصل معي</a>
+                </nav>
+
+                <!-- Language Switcher, CTA Button & Mobile Menu Trigger -->
+                <div class="flex items-center gap-2.5 sm:gap-3">
+                    <button type="button" id="lang-toggle-btn" onclick="toggleLanguage()" aria-label="Switch Language" class="px-3.5 py-2 rounded-xl bg-slate-900/95 hover:bg-slate-800 border border-cyan-500/40 hover:border-cyan-400 text-cyan-300 font-extrabold text-xs sm:text-sm flex items-center gap-2 transition cursor-pointer shadow-sm">
+                        <i class="fa-solid fa-globe text-cyan-400"></i>
+                        <span id="lang-toggle-label">EN</span>
+                    </button>
+
+                    <a href="#contact" onclick="showMainView('contact')" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-500 hover:to-blue-500 text-white font-bold text-sm shadow-lg shadow-purple-600/25 transition-all transform hover:-translate-y-0.5">
+                        <i class="fa-solid fa-rocket text-xs"></i>
+                        <span data-i18n="cta_consult">اطلب استشارة مجانية</span>
+                    </a>
+                    
+                    <button id="mobile-menu-btn" aria-label="القائمة" class="lg:hidden p-2.5 rounded-xl bg-slate-800/80 border border-slate-700 text-slate-200 hover:text-white hover:bg-slate-700 transition">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-[#090e1f]/95 backdrop-blur-xl border-b border-slate-800 px-4 pt-3 pb-6 space-y-2">
+            <a href="#home" onclick="showMainView('home')" data-i18n="nav_home" class="mobile-link block px-4 py-3 rounded-xl text-base font-bold text-slate-200 hover:bg-purple-600/20 hover:text-white transition">الرئيسية</a>
+            <a href="#about" onclick="showMainView('about')" data-i18n="nav_about" class="mobile-link block px-4 py-3 rounded-xl text-base font-bold text-slate-200 hover:bg-purple-600/20 hover:text-white transition">من أنا</a>
+            <a href="#services" onclick="showMainView('services')" data-i18n="nav_services" class="mobile-link block px-4 py-3 rounded-xl text-base font-bold text-slate-200 hover:bg-purple-600/20 hover:text-white transition">خدماتي</a>
+            <a href="#portfolio" onclick="showMainView('portfolio')" data-i18n="nav_portfolio" class="mobile-link block px-4 py-3 rounded-xl text-base font-bold text-slate-200 hover:bg-purple-600/20 hover:text-white transition">أعمالي</a>
+            <a href="#testimonials" onclick="showMainView('testimonials')" data-i18n="nav_testimonials" class="mobile-link block px-4 py-3 rounded-xl text-base font-bold text-slate-200 hover:bg-purple-600/20 hover:text-white transition">آراء العملاء</a>
+            <button type="button" onclick="openBlogView()" class="mobile-link w-full text-start flex items-center justify-between px-4 py-3 rounded-xl text-base font-bold text-cyan-400 hover:bg-purple-600/20 hover:text-white transition cursor-pointer">
+                <span data-i18n="nav_blog_mobile">المدونة التقنية والسيو</span>
+                <span data-i18n="nav_blog_mobile_badge" class="px-2 py-0.5 text-xs rounded-full bg-purple-600/30 text-purple-300">صفحة المدونة</span>
+            </button>
+            <a href="#contact" onclick="showMainView('contact')" data-i18n="nav_contact" class="mobile-link block px-4 py-3 rounded-xl text-base font-bold text-slate-200 hover:bg-purple-600/20 hover:text-white transition">تواصل معي</a>
+            <div class="pt-2">
+                <a href="#contact" onclick="showMainView('contact')" class="mobile-link flex items-center justify-center gap-2 w-full py-3 rounded-xl bg-gradient-to-r from-purple-600 to-blue-600 text-white font-bold shadow-lg">
+                    <i class="fa-solid fa-rocket"></i>
+                    <span data-i18n="cta_consult">اطلب استشارة مجانية</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN LANDING PAGE VIEW -->
+    <main id="main-landing-view">
+    <!-- Hero Section -->
+    <section id="home" class="relative pt-32 pb-20 lg:pt-40 lg:pb-28 hero-glow z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Right Content Column -->
+                <div class="lg:col-span-7 text-center lg:text-start space-y-6">
+                    <!-- Experience Badge -->
+                    <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-purple-950/60 border border-purple-500/30 text-purple-300 text-xs sm:text-sm font-bold shadow-inner">
+                        <span class="w-2.5 h-2.5 rounded-full bg-cyan-400 animate-ping"></span>
+                        <span data-i18n="hero_badge">+12 عامًا من الخبرة في البرمجة والسيو والتسويق الرقمي</span>
+                    </div>
+
+                    <!-- Main Headline -->
+                    <div class="space-y-2">
+                        <p class="text-cyan-400 font-extrabold text-xl sm:text-2xl tracking-wide" dir="ltr">Osama El Emam</p>
+                        <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black text-white leading-tight">
+                            <span data-i18n="hero_title_1">مهندس برمجيات و</span>
+                            <span data-i18n="hero_title_2" class="gradient-text block sm:inline">خبير تحسين محركات البحث SEO</span>
+                        </h1>
+                    </div>
+
+                    <!-- Subheadline -->
+                    <h2 data-i18n="hero_subtitle" class="text-xl sm:text-2xl font-extrabold gradient-text-gold leading-relaxed">
+                        أطور مشاريعك تقنيًا... و أقودها لتصدر نتائج البحث SEO
+                    </h2>
+
+                    <!-- Bio Paragraph -->
+                    <p data-i18n="hero_bio" class="text-slate-300 text-base sm:text-lg leading-relaxed font-tajawal max-w-2xl mx-auto lg:mx-0">
+                        بخبرة تمتد لأكثر من 12 عامًا في مجال البرمجة، و تحسين محركات البحث (SEO)، و إدارة السوشيال ميديا، أقدّم لك حلولًا رقمية متكاملة تبدأ من بناء وتطوير موقعك بشكل احترافي، وتهيئته ليظهر في الصفحات الأولى على محركات البحث، وصولًا إلى إنشاء وإدارة حضور فعّال وجاذب على منصات التواصل الاجتماعي.
+                    </p>
+
+                    <!-- Dual CTAs + LinkedIn Action -->
+                    <div class="flex flex-col sm:flex-row flex-wrap items-center justify-center lg:justify-start gap-3.5 pt-2">
+                        <a href="https://wa.me/201272434128?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%85%D9%87%D9%86%D8%AF%D8%B3%20%D8%A3%D8%B3%D8%A7%D9%85%D8%A9%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A8%D8%AF%D8%A1%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D9%8A%20%D9%88%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%83" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-7 py-4 rounded-2xl bg-gradient-to-r from-purple-600 via-blue-600 to-cyan-500 hover:opacity-95 text-white font-extrabold text-sm sm:text-base shadow-xl shadow-purple-600/30 flex items-center justify-center gap-3 transition-all transform hover:-translate-y-1">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                            <span data-i18n="hero_cta_wa">ابدأ مشروعك عبر واتساب</span>
+                        </a>
+                        <a href="#services" class="w-full sm:w-auto px-6 py-4 rounded-2xl bg-slate-900/90 hover:bg-slate-800 border border-slate-700 hover:border-purple-500/50 text-white font-bold text-sm sm:text-base flex items-center justify-center gap-2 transition-all">
+                            <span data-i18n="hero_cta_services">استكشف خدماتي</span>
+                            <i class="fa-solid fa-layer-group text-cyan-400"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/osama-el-emam-384ba2282" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-5 py-4 rounded-2xl bg-[#0a66c2]/15 hover:bg-[#0a66c2]/25 border border-[#0a66c2]/50 text-[#60a5fa] hover:text-white font-bold text-sm flex items-center justify-center gap-2 transition-all">
+                            <i class="fa-brands fa-linkedin-in text-lg"></i>
+                            <span data-i18n="linkedin_label">لينكد إن (LinkedIn)</span>
+                        </a>
+                    </div>
+
+                    <!-- Regional Trust Strip -->
+                    <div class="pt-4 flex flex-wrap items-center justify-center lg:justify-start gap-x-6 gap-y-2 text-xs sm:text-sm text-slate-400 font-semibold">
+                        <span class="flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-amber-400"></i> <span data-i18n="region_ksa">جدة والرياض (السعودية)</span></span>
+                        <span class="flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-cyan-400"></i> <span data-i18n="region_egypt">مصر</span></span>
+                        <span class="flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-purple-400"></i> <span data-i18n="region_uae">الإمارات والشرق الأوسط</span></span>
+                    </div>
+                </div>
+
+                <!-- Left Full Portrait Showcase Column -->
+                <div class="lg:col-span-5">
+                    <div class="relative mx-auto max-w-sm sm:max-w-md">
+                        <!-- Ambient Halo Glow behind Portrait -->
+                        <div class="absolute -inset-3 rounded-[2.2rem] bg-gradient-to-tr from-purple-600/40 via-blue-500/30 to-amber-400/30 blur-2xl opacity-80 pointer-events-none"></div>
+
+                        <!-- Luxury Glass Portrait Frame (Full Uncropped Image) -->
+                        <div class="relative rounded-[2rem] bg-black/95 p-2.5 sm:p-3 border border-purple-500/40 shadow-2xl overflow-hidden">
+                            <!-- Top Status Bar inside Frame -->
+                            <div class="flex items-center justify-between px-3 py-2 mb-2 rounded-2xl bg-slate-950/90 border border-slate-800/90">
+                                <div class="flex items-center gap-1.5">
+                                    <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                                    <span class="text-[11px] font-bold text-slate-300">متاح للاستشارات والمشاريع</span>
+                                </div>
+                                <span class="text-[11px] font-mono text-amber-400 font-bold" dir="ltr">SEO #1 Expert</span>
+                            </div>
+
+                            <!-- Full Image Container (No Cropping) -->
+                            <div class="relative rounded-2xl overflow-hidden bg-black flex items-center justify-center">
+                                <img 
+                                    src="photo_2026-11-28_14-49-44.jpg" 
+                                    alt="المهندس أسامة الإمام - مهندس برمجيات و خبير تحسين محركات البحث SEO" 
+                                    onerror="this.onerror=null; this.src='https://placehold.co/600x900/060913/f8fafc?text=Osama+El+Emam';"
+                                    class="w-full h-auto max-h-[520px] object-contain mx-auto block rounded-xl transition-transform duration-500 hover:scale-[1.02]"
+                                >
+                                <!-- Subtle Bottom Gradient Blend -->
+                                <div class="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-black via-black/60 to-transparent pointer-events-none"></div>
+                                
+                                <!-- Bottom Name Overlay inside Portrait -->
+                                <div class="absolute bottom-3 inset-x-3 flex items-center justify-between px-4 py-2.5 rounded-xl bg-slate-950/85 backdrop-blur-md border border-white/10">
+                                    <div>
+                                        <p data-i18n="portrait_name" class="text-sm font-extrabold text-white leading-tight">م. أسامة الإمام</p>
+                                        <p class="text-[11px] text-cyan-400 font-semibold">Software & SEO Architect</p>
+                                    </div>
+                                    <div class="flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-amber-500/15 border border-amber-500/30 text-amber-400 text-xs font-extrabold">
+                                        <i class="fa-solid fa-award"></i>
+                                        <span data-i18n="portrait_exp">+12 سنة</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Floating Badge Top-Right -->
+                        <div class="hidden sm:flex items-center gap-2.5 px-4 py-2.5 rounded-2xl glass-card border border-cyan-500/40 shadow-xl absolute -top-4 -right-5 animate-float">
+                            <div class="w-9 h-9 rounded-xl bg-cyan-500/20 text-cyan-400 flex items-center justify-center text-base">
+                                <i class="fa-solid fa-ranking-star"></i>
+                            </div>
+                            <div>
+                                <span data-i18n="float_seo_sub" class="block text-[11px] text-slate-400 font-semibold">نتائج جوجل</span>
+                                <span data-i18n="float_seo_val" class="text-xs font-black text-white">تصدر الصفحة #1</span>
+                            </div>
+                        </div>
+
+                        <!-- Floating Badge Bottom-Left -->
+                        <div class="hidden sm:flex items-center gap-2.5 px-4 py-2.5 rounded-2xl glass-card border border-purple-500/40 shadow-xl absolute -bottom-4 -left-5">
+                            <div class="w-9 h-9 rounded-xl bg-purple-500/20 text-purple-400 flex items-center justify-center text-base">
+                                <i class="fa-solid fa-gauge-high"></i>
+                            </div>
+                            <div>
+                                <span data-i18n="float_perf_sub" class="block text-[11px] text-slate-400 font-semibold">الأداء التقني</span>
+                                <span class="text-xs font-black text-emerald-400" dir="ltr">Core Web Vitals 99%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Key Metrics Bar -->
+            <div class="mt-16 lg:mt-20 grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+                <div class="glass-card rounded-2xl p-6 text-center">
+                    <div class="text-3xl sm:text-4xl font-black gradient-text mb-1">+12</div>
+                    <div data-i18n="stat_exp" class="text-sm sm:text-base font-bold text-slate-300">سنة خبرة عملية</div>
+                </div>
+                <div class="glass-card rounded-2xl p-6 text-center">
+                    <div class="text-3xl sm:text-4xl font-black gradient-text-gold mb-1">+150</div>
+                    <div data-i18n="stat_projects" class="text-sm sm:text-base font-bold text-slate-300">مشروع ومتجر ناجح</div>
+                </div>
+                <div class="glass-card rounded-2xl p-6 text-center">
+                    <div class="text-3xl sm:text-4xl font-black text-emerald-400 mb-1">+300%</div>
+                    <div data-i18n="stat_traffic" class="text-sm sm:text-base font-bold text-slate-300">نمو في الزيارات العضوية</div>
+                </div>
+                <div class="glass-card rounded-2xl p-6 text-center">
+                    <div data-i18n="stat_region_title" class="text-2xl sm:text-3xl font-black text-cyan-400 mb-2">تغطية إقليمية</div>
+                    <div data-i18n="stat_region_sub" class="text-xs sm:text-sm font-bold text-slate-300">السعودية • مصر • الإمارات • الخليج</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section (من أنا) -->
+    <section id="about" class="relative py-20 lg:py-28 z-10 border-t border-slate-800/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Value Proposition Card -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-500/10 border border-blue-500/30 text-blue-400 text-xs font-bold">
+                        <i class="fa-solid fa-user-tie"></i>
+                        <span data-i18n="about_badge">شريكك التقني والتسويقي للنجاح الرقمي</span>
+                    </div>
+                    
+                    <h2 class="text-3xl sm:text-4xl font-black text-white leading-snug">
+                        <span data-i18n="about_title_1">لماذا تختار</span> <span data-i18n="about_title_name" class="gradient-text">أسامة الإمام</span> <span data-i18n="about_title_2">لقيادة مشروعك الرقمي؟</span>
+                    </h2>
+
+                    <div class="glass-card rounded-3xl p-6 sm:p-8 border-s-4 border-s-purple-500 space-y-4">
+                        <p data-i18n="about_p1" class="text-slate-200 text-base sm:text-lg leading-relaxed font-tajawal">
+                            أساعدك على تحويل فكرتك إلى مشروع رقمي متكامل، مدعوم بالأداء التقني، و التحسين التسويقي، و الظهور القوي أمام جمهورك المستهدف. سواء كنت رائد أعمال، صاحب شركة، أو حتى فرد لديه فكرة واعدة – سأكون شريكك التقني والتسويقي لتحقيق نتائج فعلية وملموسة أفضل خبير سيو في جدة و السعودية و مصر و الإمارات و الشرق الأوسط.
+                        </p>
+                        <p data-i18n="about_p2" class="text-slate-400 text-sm sm:text-base leading-relaxed font-tajawal">
+                            الجمع بين الخبرة العميقة في هندسة البرمجيات وفهم خوارزميات محركات البحث يمنح موقعك ميزة تنافسية حقيقية؛ حيث نبني البنية التحتية السليمة منذ السطر البرمجي الأول لضمان سرعة فائقة وأرشفة مثالية وتجربة مستخدم تضاعف من معدلات التحويل والمبيعات.
+                        </p>
+                    </div>
+
+                    <!-- Interactive Skill/Expertise Pills -->
+                    <div class="pt-2">
+                        <h3 data-i18n="skills_heading" class="text-sm font-bold text-slate-400 mb-3">مجالات التخصص والخبرة الأساسية:</h3>
+                        <div id="skills-container" class="flex flex-wrap gap-2.5">
+                            <button type="button" data-skill-key="skill_1" data-skill="تهيئة البنية البرمجية لمحركات البحث، إصلاح أخطاء الزحف والأرشفة، وتحسين Schema Markup." class="skill-pill active px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-purple-600 text-white border border-purple-400 shadow-md transition-all cursor-pointer">
+                                Technical SEO
+                            </button>
+                            <button type="button" data-skill-key="skill_2" data-skill="تطوير مواقع وتطبيقات ويب مخصصة بأحدث التقنيات البرمجية وبأعلى معايير الأمان والسرعة." class="skill-pill px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-900/90 text-slate-300 border border-slate-700 hover:border-purple-500 transition-all cursor-pointer">
+                                Full-Stack Development
+                            </button>
+                            <button type="button" data-skill-key="skill_3" data-skill="تحسين متاجر سلة وزد وووردبريس لتصدر الكلمات الشرائية وزيادة المبيعات العضوية." class="skill-pill px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-900/90 text-slate-300 border border-slate-700 hover:border-purple-500 transition-all cursor-pointer">
+                                Salla & E-commerce Optimization
+                            </button>
+                            <button type="button" data-skill-key="skill_4" data-skill="تحقيق درجات خضراء (+95) في مؤشرات أداء الويب الأساسية من جوجل لسرعة تحميل خاطفة." class="skill-pill px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-900/90 text-slate-300 border border-slate-700 hover:border-purple-500 transition-all cursor-pointer">
+                                Core Web Vitals
+                            </button>
+                            <button type="button" data-skill-key="skill_5" data-skill="إدارة حسابات التواصل الاجتماعي وتصميم حملات تيك توك وسناب وإنستغرام الممولة عالية العائد." class="skill-pill px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-900/90 text-slate-300 border border-slate-700 hover:border-purple-500 transition-all cursor-pointer">
+                                Social Media & TikTok Campaigns
+                            </button>
+                            <button type="button" data-skill-key="skill_6" data-skill="بناء خطط محتوى متوافقة مع نية البحث (Search Intent) تستهدف العملاء الجاهزين للشراء." class="skill-pill px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-900/90 text-slate-300 border border-slate-700 hover:border-purple-500 transition-all cursor-pointer">
+                                Content Strategy
+                            </button>
+                        </div>
+                        <!-- Dynamic Skill Description Box -->
+                        <div id="skill-detail-box" class="mt-4 p-4 rounded-2xl bg-slate-900/80 border border-cyan-500/30 text-cyan-300 text-sm font-medium flex items-center gap-3">
+                            <i class="fa-solid fa-circle-info text-cyan-400 text-lg shrink-0"></i>
+                            <span id="skill-detail-text">تهيئة البنية البرمجية لمحركات البحث، إصلاح أخطاء الزحف والأرشفة، وتحسين Schema Markup.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Pillars Grid -->
+                <div class="lg:col-span-5 space-y-5">
+                    <!-- Mini Portrait & Executive Summary Card -->
+                    <div class="glass-card rounded-3xl p-5 border border-purple-500/30 flex items-center justify-between gap-4">
+                        <div class="flex items-center gap-4 min-w-0">
+                            <div class="w-20 h-24 rounded-2xl bg-black border border-amber-400/40 overflow-hidden shrink-0 flex items-center justify-center">
+                                <img 
+                                    src="photo_2026-11-28_14-49-44.jpg" 
+                                    alt="أسامة الإمام" 
+                                    onerror="this.onerror=null; this.src='https://placehold.co/200x240/060913/f8fafc?text=OE';"
+                                    class="w-full h-full object-contain"
+                                >
+                            </div>
+                            <div class="space-y-1 min-w-0">
+                                <span data-i18n="mini_card_badge" class="inline-block px-2.5 py-0.5 rounded-md bg-amber-500/15 text-amber-400 text-[11px] font-bold">قيادة تقنية وتسويقية</span>
+                                <h3 data-i18n="mini_card_name" class="text-lg font-extrabold text-white truncate">أسامة الإمام</h3>
+                                <p data-i18n="mini_card_desc" class="text-xs text-slate-400 font-tajawal leading-relaxed">خبرة +12 عامًا في هندسة البرمجيات وتصدر محركات البحث في الأسواق الخليجية والعربية.</p>
+                                <a href="https://linkedin.com/in/osama-el-emam-384ba2282" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-bold text-[#60a5fa] hover:text-white pt-1 transition">
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                    <span data-i18n="linkedin_profile_link">الملف الشخصي على LinkedIn</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="glass-card rounded-2xl p-6 flex items-start gap-4">
+                        <div class="w-12 h-12 rounded-2xl bg-purple-600/20 border border-purple-500/30 flex items-center justify-center text-purple-400 text-xl shrink-0">
+                            <i class="fa-solid fa-microchip"></i>
+                        </div>
+                        <div>
+                            <h3 data-i18n="pillar_1_title" class="text-lg font-extrabold text-white mb-1">كود برمجي صديق لجوجل</h3>
+                            <p data-i18n="pillar_1_desc" class="text-sm text-slate-400 font-tajawal leading-relaxed">بناء مواقع نظيفة برمجيًا تخلو من الأخطاء التقنية التي تعيق عناكب البحث عن فهم محتواك.</p>
+                        </div>
+                    </div>
+
+                    <div class="glass-card rounded-2xl p-6 flex items-start gap-4">
+                        <div class="w-12 h-12 rounded-2xl bg-cyan-600/20 border border-cyan-500/30 flex items-center justify-center text-cyan-400 text-xl shrink-0">
+                            <i class="fa-solid fa-chart-line"></i>
+                        </div>
+                        <div>
+                            <h3 data-i18n="pillar_2_title" class="text-lg font-extrabold text-white mb-1">استراتيجيات مبنية على البيانات</h3>
+                            <p data-i18n="pillar_2_desc" class="text-sm text-slate-400 font-tajawal leading-relaxed">تحليل دقيق للسوق والمنافسين في السعودية والخليج ومصر لاقتناص الكلمات المفتاحية الأكثر ربحية.</p>
+                        </div>
+                    </div>
+
+                    <div class="glass-card rounded-2xl p-6 flex items-start gap-4">
+                        <div class="w-12 h-12 rounded-2xl bg-amber-500/20 border border-amber-500/30 flex items-center justify-center text-amber-400 text-xl shrink-0">
+                            <i class="fa-solid fa-handshake-angle"></i>
+                        </div>
+                        <div>
+                            <h3 data-i18n="pillar_3_title" class="text-lg font-extrabold text-white mb-1">حلول شاملة تحت سقف واحد</h3>
+                            <p data-i18n="pillar_3_desc" class="text-sm text-slate-400 font-tajawal leading-relaxed">لا حاجة للتشتت بين مبرمج ومسوق؛ تحصل على رؤية متكاملة تربط التطوير التقني بالنمو التسويقي.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section (خدماتي المتكاملة) -->
+    <section id="services" class="relative py-20 lg:py-28 z-10 bg-[#080c1a]/70 border-t border-slate-800/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-purple-500/10 border border-purple-500/30 text-purple-300 text-xs font-bold">
+                    حلول رقمية متكاملة لنمو أعمالك
+                </span>
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-black text-white">
+                    خدماتي <span class="gradient-text">التقنية والتسويقية</span>
+                </h2>
+                <p class="text-slate-400 text-base sm:text-lg font-tajawal">
+                    منظومة خدمات مترابطة صُممت خصيصًا لبناء حضورك الرقمي، مضاعفة زياراتك المستهدفة، وتحويل الزوار إلى عملاء دائمين.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6 lg:gap-8">
+                <!-- Service Card 1 -->
+                <div class="glass-card rounded-3xl p-7 sm:p-8 flex flex-col justify-between group">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-blue-600 to-cyan-500 flex items-center justify-center text-white text-2xl mb-6 shadow-lg shadow-blue-600/30 group-hover:scale-110 transition-transform">
+                            <i class="fa-solid fa-laptop-code"></i>
+                        </div>
+                        <h3 class="text-2xl font-extrabold text-white mb-3">تطوير المواقع والمتاجر الإلكترونية</h3>
+                        <p class="text-slate-300 font-tajawal leading-relaxed mb-6">
+                            بناء مواقع سريعة ومتجاوبة ومتوافقة مع معايير Google Core Web Vitals ومنصات سلة وووردبريس، بتصميم عصري يركز على تجربة المستخدم ورفع معدل التحويل.
+                        </p>
+                        <ul class="space-y-2.5 text-sm text-slate-400 mb-6">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-cyan-400"></i> برمجة مواقع شركات ومنصات مخصصة بالكامل</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-cyan-400"></i> تخصيص وتطوير متاجر سلة (Salla) وووردبريس</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-cyan-400"></i> تحسين السرعة والأداء التقني لجميع الأجهزة</li>
+                        </ul>
+                    </div>
+                    <a href="#contact" onclick="selectService('تطوير المواقع والمتاجر الإلكترونية')" class="inline-flex items-center gap-2 text-cyan-400 font-bold text-sm hover:text-cyan-300 transition">
+                        <span>اطلب هذه الخدمة الآن</span>
+                        <i class="fa-solid fa-arrow-left text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div class="glass-card rounded-3xl p-7 sm:p-8 flex flex-col justify-between group border-purple-500/30">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-purple-600 to-pink-600 flex items-center justify-center text-white text-2xl shadow-lg shadow-purple-600/30 group-hover:scale-110 transition-transform">
+                                <i class="fa-solid fa-magnifying-glass-chart"></i>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-amber-500/15 border border-amber-500/30 text-amber-400 text-xs font-bold">الأكثر طلبًا</span>
+                        </div>
+                        <h3 class="text-2xl font-extrabold text-white mb-3">تحسين محركات البحث SEO</h3>
+                        <p class="text-slate-300 font-tajawal leading-relaxed mb-6">
+                            دراسة المنافسين، السيو التقني (Technical SEO)، بناء الروابط القوية، وتصدر الكلمات المفتاحية في جدة والسعودية ومصر والإمارات لجلب زيارات مجانية عالية الجودة.
+                        </p>
+                        <ul class="space-y-2.5 text-sm text-slate-400 mb-6">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-purple-400"></i> فحص تقني شامل وإصلاح أخطاء الأرشفة والسرعة</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-purple-400"></i> السيو المحلي (Local SEO) وخرائط جوجل</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-purple-400"></i> تقارير شهرية شفافة لترتيب الكلمات ونمو الزيارات</li>
+                        </ul>
+                    </div>
+                    <a href="#contact" onclick="selectService('تحسين محركات البحث SEO')" class="inline-flex items-center gap-2 text-purple-400 font-bold text-sm hover:text-purple-300 transition">
+                        <span>احجز تحليل SEO لموقعك</span>
+                        <i class="fa-solid fa-arrow-left text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="glass-card rounded-3xl p-7 sm:p-8 flex flex-col justify-between group">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-amber-500 to-orange-600 flex items-center justify-center text-white text-2xl mb-6 shadow-lg shadow-amber-500/30 group-hover:scale-110 transition-transform">
+                            <i class="fa-solid fa-hashtag"></i>
+                        </div>
+                        <h3 class="text-2xl font-extrabold text-white mb-3">إدارة السوشيال ميديا والحملات الإعلانية</h3>
+                        <p class="text-slate-300 font-tajawal leading-relaxed mb-6">
+                            بناء حضور رقمي قوي وجاذب لعلامتك التجارية، وإدارة حملات تيك توك ومنصات التواصل الاجتماعي الممولة لزيادة الوعي والوصول ومضاعفة المبيعات.
+                        </p>
+                        <ul class="space-y-2.5 text-sm text-slate-400 mb-6">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-400"></i> إدارة احترافية لحسابات التواصل وصناعة المحتوى</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-400"></i> إطلاق وتحسين حملات TikTok و Meta و Google Ads</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-400"></i> استهداف دقيق للجمهور في الأسواق الخليجية والعربية</li>
+                        </ul>
+                    </div>
+                    <a href="#contact" onclick="selectService('إدارة السوشيال ميديا والحملات الإعلانية')" class="inline-flex items-center gap-2 text-amber-400 font-bold text-sm hover:text-amber-300 transition">
+                        <span>ابدأ حملتك التسويقية</span>
+                        <i class="fa-solid fa-arrow-left text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Service Card 4 -->
+                <div class="glass-card rounded-3xl p-7 sm:p-8 flex flex-col justify-between group">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center text-white text-2xl mb-6 shadow-lg shadow-emerald-500/30 group-hover:scale-110 transition-transform">
+                            <i class="fa-solid fa-compass-drafting"></i>
+                        </div>
+                        <h3 class="text-2xl font-extrabold text-white mb-3">الاستشارات التقنية والتسويقية</h3>
+                        <p class="text-slate-300 font-tajawal leading-relaxed mb-6">
+                            خطط نمو متكاملة وخارطة طريق واضحة لتحويل الأفكار الناشئة والشركات القائمة إلى مشاريع رقمية مربحة ومستدامة بعيدًا عن التجارب المكلفة.
+                        </p>
+                        <ul class="space-y-2.5 text-sm text-slate-400 mb-6">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> تقييم البنية التقنية والتسويقية للمشاريع القائمة</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> اختيار التقنيات والمنصات الأنسب لميزانيتك وأهدافك</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> جلسات استشارية مباشرة لرواد الأعمال وأصحاب الشركات</li>
+                        </ul>
+                    </div>
+                    <a href="#contact" onclick="selectService('الاستشارات التقنية والتسويقية')" class="inline-flex items-center gap-2 text-emerald-400 font-bold text-sm hover:text-emerald-300 transition">
+                        <span>احجز جلستك الاستشارية</span>
+                        <i class="fa-solid fa-arrow-left text-xs"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio & Case Studies Section (نماذج الأعمال والنتائج) -->
+    <section id="portfolio" class="relative py-20 lg:py-28 z-10 border-t border-slate-800/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+                <div class="space-y-3">
+                    <span class="inline-block px-4 py-1.5 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 text-xs font-bold">
+                        مشاريع حقيقية ونتائج موثقة
+                    </span>
+                    <h2 class="text-3xl sm:text-4xl font-black text-white">
+                        معرض الأعمال <span class="gradient-text">ونتائج السيو SEO</span>
+                    </h2>
+                    <p class="text-sm sm:text-base text-slate-400 font-tajawal max-w-xl">
+                        نماذج مختارة من المتاجر الإلكترونية والمنصات التي تم تطويرها وتهيئتها لمحركات البحث، بالإضافة إلى نتائج الأداء العضوي في Google Search Console.
+                    </p>
+                </div>
+
+                <!-- Filter Tabs -->
+                <div class="flex flex-wrap gap-2" id="portfolio-filters">
+                    <button type="button" data-filter="all" class="filter-btn active px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-purple-600 text-white transition cursor-pointer">
+                        الكل (7)
+                    </button>
+                    <button type="button" data-filter="dev" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-900 text-slate-300 border border-slate-700 hover:border-purple-500 transition cursor-pointer">
+                        متاجر إلكترونية
+                    </button>
+                    <button type="button" data-filter="seo" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-900 text-slate-300 border border-slate-700 hover:border-purple-500 transition cursor-pointer">
+                        نتائج SEO
+                    </button>
+                </div>
+            </div>
+
+            <!-- Case Studies Grid -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-7" id="portfolio-grid">
+                
+                <!-- Work 1: Electronics & Laptops Store -->
+                <article class="portfolio-item glass-card rounded-3xl overflow-hidden flex flex-col justify-between group" data-category="dev">
+                    <div>
+                        <div class="relative bg-[#132232] overflow-hidden border-b border-slate-800 cursor-pointer" onclick="openCaseModal(0)">
+                            <img 
+                                src="bc2c8643-6884-4a65-b640-aa5a1065940f.jpg" 
+                                alt="تصميم وتطوير متجر إلكتروني للأجهزة الذكية واللابتوبات" 
+                                onerror="this.onerror=null; this.src='https://placehold.co/800x600/0f172a/38bdf8?text=Electronics+Store';"
+                                class="w-full h-56 sm:h-60 object-contain bg-[#132232] p-2 transition-transform duration-500 group-hover:scale-105"
+                            >
+                            <span class="absolute top-3 right-3 px-3 py-1 rounded-lg bg-blue-600/90 backdrop-blur-md text-white text-[11px] font-bold shadow">
+                                متاجر إلكترونية
+                            </span>
+                            <span class="absolute bottom-3 left-3 w-9 h-9 rounded-xl bg-slate-950/80 text-white flex items-center justify-center text-xs border border-white/15 opacity-90 group-hover:bg-purple-600 transition">
+                                <i class="fa-solid fa-magnifying-glass-plus"></i>
+                            </span>
+                        </div>
+                        <div class="p-6 space-y-3">
+                            <div class="flex items-center justify-between text-xs text-slate-400">
+                                <span class="text-cyan-400 font-bold">الإلكترونيات والهواتف الذكية</span>
+                                <span><i class="fa-solid fa-location-dot text-amber-400 ml-1"></i> السعودية</span>
+                            </div>
+                            <h3 class="text-lg font-extrabold text-white leading-snug">
+                                متجر متكامل للأجهزة الذكية واللابتوبات
+                            </h3>
+                            <p class="text-xs sm:text-sm text-slate-300 font-tajawal leading-relaxed">
+                                تصميم وتطوير واجهة متجر احترافية تدعم باقات التقسيط الميسر وتصنيفات الهواتف واللابتوبات والساعات الذكية بتجربة مستخدم عالية التحويل.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6">
+                        <button type="button" onclick="openCaseModal(0)" class="w-full py-3 rounded-xl bg-slate-800/90 hover:bg-purple-600 text-white font-bold text-xs sm:text-sm transition flex items-center justify-center gap-2 cursor-pointer">
+                            <span>معاينة التصميم والتفاصيل</span>
+                            <i class="fa-solid fa-expand text-xs"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Work 2: Digital Gaming & V-Bucks Store -->
+                <article class="portfolio-item glass-card rounded-3xl overflow-hidden flex flex-col justify-between group" data-category="dev">
+                    <div>
+                        <div class="relative bg-[#132232] overflow-hidden border-b border-slate-800 cursor-pointer" onclick="openCaseModal(1)">
+                            <img 
+                                src="882ffaf2-e762-4763-97f4-6708549a70d7.jpg" 
+                                alt="متجر إلكتروني لمنتجات الألعاب الرقمية وبطاقات الشحن" 
+                                onerror="this.onerror=null; this.src='https://placehold.co/800x600/0f172a/818cf8?text=Gaming+Digital+Store';"
+                                class="w-full h-56 sm:h-60 object-contain bg-[#132232] p-2 transition-transform duration-500 group-hover:scale-105"
+                            >
+                            <span class="absolute top-3 right-3 px-3 py-1 rounded-lg bg-purple-600/90 backdrop-blur-md text-white text-[11px] font-bold shadow">
+                                متاجر رقمية
+                            </span>
+                            <span class="absolute bottom-3 left-3 w-9 h-9 rounded-xl bg-slate-950/80 text-white flex items-center justify-center text-xs border border-white/15 opacity-90 group-hover:bg-purple-600 transition">
+                                <i class="fa-solid fa-magnifying-glass-plus"></i>
+                            </span>
+                        </div>
+                        <div class="p-6 space-y-3">
+                            <div class="flex items-center justify-between text-xs text-slate-400">
+                                <span class="text-purple-400 font-bold">الألعاب والبطاقات الرقمية</span>
+                                <span><i class="fa-solid fa-bolt text-amber-400 ml-1"></i> تسليم فوري</span>
+                            </div>
+                            <h3 class="text-lg font-extrabold text-white leading-snug">
+                                متجر الألعاب الرقمية وبطاقات الشحن V-Bucks
+                            </h3>
+                            <p class="text-xs sm:text-sm text-slate-300 font-tajawal leading-relaxed">
+                                تطوير متجر رقمي متجاوب بالكامل لبيع بطاقات الشحن والحسابات النادرة مع نظام تسليم فوري وبوابات دفع وتقسيط متعددة.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6">
+                        <button type="button" onclick="openCaseModal(1)" class="w-full py-3 rounded-xl bg-slate-800/90 hover:bg-purple-600 text-white font-bold text-xs sm:text-sm transition flex items-center justify-center gap-2 cursor-pointer">
+                            <span>معاينة التصميم والتفاصيل</span>
+                            <i class="fa-solid fa-expand text-xs"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Work 3: Google Search Console SEO Results -->
+                <article class="portfolio-item glass-card rounded-3xl overflow-hidden flex flex-col justify-between group border-emerald-500/30" data-category="seo">
+                    <div>
+                        <div class="relative bg-[#132232] overflow-hidden border-b border-slate-800 cursor-pointer" onclick="openCaseModal(2)">
+                            <img 
+                                src="208b79ab-7a55-41ea-a729-b54fc6c53043.jpg" 
+                                alt="نتائج تحسين محركات البحث SEO وزيادة الزيارات في Google Search Console" 
+                                onerror="this.onerror=null; this.src='https://placehold.co/800x600/0f172a/10b981?text=Google+Search+Console+SEO';"
+                                class="w-full h-56 sm:h-60 object-contain bg-[#132232] p-2 transition-transform duration-500 group-hover:scale-105"
+                            >
+                            <span class="absolute top-3 right-3 px-3 py-1 rounded-lg bg-emerald-600/90 backdrop-blur-md text-white text-[11px] font-bold shadow">
+                                نتائج SEO موثقة
+                            </span>
+                            <span class="absolute bottom-3 left-3 w-9 h-9 rounded-xl bg-slate-950/80 text-white flex items-center justify-center text-xs border border-white/15 opacity-90 group-hover:bg-emerald-600 transition">
+                                <i class="fa-solid fa-magnifying-glass-plus"></i>
+                            </span>
+                        </div>
+                        <div class="p-6 space-y-3">
+                            <div class="flex items-center justify-between text-xs text-slate-400">
+                                <span class="text-emerald-400 font-bold">Google Search Console</span>
+                                <span><i class="fa-solid fa-arrow-trend-up text-emerald-400 ml-1"></i> 1.67M ظهور</span>
+                            </div>
+                            <h3 class="text-lg font-extrabold text-white leading-snug">
+                                نتائج حملات SEO وتضاعف الزيارات العضوية
+                            </h3>
+                            <p class="text-xs sm:text-sm text-slate-300 font-tajawal leading-relaxed">
+                                قفزات مستمرة في مرات الظهور والنقرات العضوية عبر تحسين السيو التقني واستهداف الكلمات المفتاحية عالية التحويل في السوق الخليجي.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6">
+                        <button type="button" onclick="openCaseModal(2)" class="w-full py-3 rounded-xl bg-slate-800/90 hover:bg-emerald-600 text-white font-bold text-xs sm:text-sm transition flex items-center justify-center gap-2 cursor-pointer">
+                            <span>عرض الإحصائيات والتفاصيل</span>
+                            <i class="fa-solid fa-chart-line text-xs"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Work 4: Elixir Store (Oud & Luxury Dates) -->
+                <article class="portfolio-item glass-card rounded-3xl overflow-hidden flex flex-col justify-between group" data-category="dev">
+                    <div>
+                        <div class="relative bg-[#132232] overflow-hidden border-b border-slate-800 cursor-pointer" onclick="openCaseModal(3)">
+                            <img 
+                                src="828166e1-917b-42c5-87bb-0913bfc07e64.jpg" 
+                                alt="تصميم وتطوير متجر إكسير Elixir للعود والتمور والهدايا الفاخرة" 
+                                onerror="this.onerror=null; this.src='https://placehold.co/800x600/0f172a/f59e0b?text=Elixir+Luxury+Store';"
+                                class="w-full h-56 sm:h-60 object-contain bg-[#132232] p-2 transition-transform duration-500 group-hover:scale-105"
+                            >
+                            <span class="absolute top-3 right-3 px-3 py-1 rounded-lg bg-amber-600/90 backdrop-blur-md text-white text-[11px] font-bold shadow">
+                                متاجر فاخرة
+                            </span>
+                            <span class="absolute bottom-3 left-3 w-9 h-9 rounded-xl bg-slate-950/80 text-white flex items-center justify-center text-xs border border-white/15 opacity-90 group-hover:bg-purple-600 transition">
+                                <i class="fa-solid fa-magnifying-glass-plus"></i>
+                            </span>
+                        </div>
+                        <div class="p-6 space-y-3">
+                            <div class="flex items-center justify-between text-xs text-slate-400">
+                                <span class="text-amber-400 font-bold">العود والتمور والهدايا</span>
+                                <span><i class="fa-solid fa-location-dot text-amber-400 ml-1"></i> السعودية</span>
+                            </div>
+                            <h3 class="text-lg font-extrabold text-white leading-snug">
+                                متجر إكسير (Elixir) للعود والتمور والهدايا الفاخرة
+                            </h3>
+                            <p class="text-xs sm:text-sm text-slate-300 font-tajawal leading-relaxed">
+                                هوية بصرية وتجربة تسوق عربية أصيلة مصممة خصيصًا للمواسم والعروض الوطنية مع سرعة تحميل عالية وتوافق مثالي مع محركات البحث.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6">
+                        <button type="button" onclick="openCaseModal(3)" class="w-full py-3 rounded-xl bg-slate-800/90 hover:bg-purple-600 text-white font-bold text-xs sm:text-sm transition flex items-center justify-center gap-2 cursor-pointer">
+                            <span>معاينة التصميم والتفاصيل</span>
+                            <i class="fa-solid fa-expand text-xs"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Work 5: Luxury Perfumes Salla Store -->
+                <article class="portfolio-item glass-card rounded-3xl overflow-hidden flex flex-col justify-between group" data-category="seo">
+                    <div>
+                        <div class="relative bg-[#132232] overflow-hidden border-b border-slate-800 cursor-pointer" onclick="openCaseModal(4)">
+                            <img 
+                                src="2b51ed76-21e4-42eb-b8e9-9a748ff4d4f7.jpg" 
+                                alt="متجر عطور عربية وفرنسية فاخرة على منصة سلة مع تهيئة شاملة للسيو" 
+                                onerror="this.onerror=null; this.src='https://placehold.co/800x600/0f172a/c084fc?text=Luxury+Perfumes+Store';"
+                                class="w-full h-56 sm:h-60 object-contain bg-[#132232] p-2 transition-transform duration-500 group-hover:scale-105"
+                            >
+                            <span class="absolute top-3 right-3 px-3 py-1 rounded-lg bg-purple-600/90 backdrop-blur-md text-white text-[11px] font-bold shadow">
+                                سلة + SEO
+                            </span>
+                            <span class="absolute bottom-3 left-3 w-9 h-9 rounded-xl bg-slate-950/80 text-white flex items-center justify-center text-xs border border-white/15 opacity-90 group-hover:bg-purple-600 transition">
+                                <i class="fa-solid fa-magnifying-glass-plus"></i>
+                            </span>
+                        </div>
+                        <div class="p-6 space-y-3">
+                            <div class="flex items-center justify-between text-xs text-slate-400">
+                                <span class="text-purple-400 font-bold">العطور العربية والفرنسية</span>
+                                <span><i class="fa-solid fa-bag-shopping text-amber-400 ml-1"></i> منصة سلة</span>
+                            </div>
+                            <h3 class="text-lg font-extrabold text-white leading-snug">
+                                متجر عطور عربية وفرنسية فاخرة على منصة سلة
+                            </h3>
+                            <p class="text-xs sm:text-sm text-slate-300 font-tajawal leading-relaxed">
+                                تخصيص واجهة متجر العطور وتقسيم العطور العربية والفرنسية ودهن العود مع تهيئة شاملة للسيو لرفع معدل التحويل والظهور في جوجل.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6">
+                        <button type="button" onclick="openCaseModal(4)" class="w-full py-3 rounded-xl bg-slate-800/90 hover:bg-purple-600 text-white font-bold text-xs sm:text-sm transition flex items-center justify-center gap-2 cursor-pointer">
+                            <span>معاينة التصميم والتفاصيل</span>
+                            <i class="fa-solid fa-expand text-xs"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Work 6: The Pearl Abayas & Fashion Store -->
+                <article class="portfolio-item glass-card rounded-3xl overflow-hidden flex flex-col justify-between group" data-category="dev">
+                    <div>
+                        <div class="relative bg-[#132232] overflow-hidden border-b border-slate-800 cursor-pointer" onclick="openCaseModal(5)">
+                            <img 
+                                src="3e5af54e-6d60-48a6-835c-3750cb6be8ee.jpg" 
+                                alt="متجر ذا بيرل The Pearl للأزياء والعبايات الراقية" 
+                                onerror="this.onerror=null; this.src='https://placehold.co/800x600/0f172a/f472b6?text=The+Pearl+Fashion';"
+                                class="w-full h-56 sm:h-60 object-contain bg-[#132232] p-2 transition-transform duration-500 group-hover:scale-105"
+                            >
+                            <span class="absolute top-3 right-3 px-3 py-1 rounded-lg bg-pink-600/90 backdrop-blur-md text-white text-[11px] font-bold shadow">
+                                أزياء وعبايات
+                            </span>
+                            <span class="absolute bottom-3 left-3 w-9 h-9 rounded-xl bg-slate-950/80 text-white flex items-center justify-center text-xs border border-white/15 opacity-90 group-hover:bg-purple-600 transition">
+                                <i class="fa-solid fa-magnifying-glass-plus"></i>
+                            </span>
+                        </div>
+                        <div class="p-6 space-y-3">
+                            <div class="flex items-center justify-between text-xs text-slate-400">
+                                <span class="text-pink-400 font-bold">الأزياء والعبايات الراقية</span>
+                                <span><i class="fa-solid fa-mobile-screen text-cyan-400 ml-1"></i> متوافق مع الجوال</span>
+                            </div>
+                            <h3 class="text-lg font-extrabold text-white leading-snug">
+                                متجر "ذا بيرل" (The Pearl) للأزياء والعبايات
+                            </h3>
+                            <p class="text-xs sm:text-sm text-slate-300 font-tajawal leading-relaxed">
+                                تصميم أنيق يعكس فخامة العلامة التجارية مع سهولة استعراض الموديلات والتصنيفات وإتمام الطلب في ثوانٍ معدودة عبر الجوال.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6">
+                        <button type="button" onclick="openCaseModal(5)" class="w-full py-3 rounded-xl bg-slate-800/90 hover:bg-purple-600 text-white font-bold text-xs sm:text-sm transition flex items-center justify-center gap-2 cursor-pointer">
+                            <span>معاينة التصميم والتفاصيل</span>
+                            <i class="fa-solid fa-expand text-xs"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Work 7: Brandfull Global Brands Platform -->
+                <article class="portfolio-item glass-card rounded-3xl overflow-hidden flex flex-col justify-between group md:col-span-2 lg:col-span-3" data-category="dev">
+                    <div class="grid lg:grid-cols-12 items-center">
+                        <div class="lg:col-span-5 relative bg-[#132232] overflow-hidden border-b lg:border-b-0 lg:border-l border-slate-800 cursor-pointer h-full flex items-center justify-center" onclick="openCaseModal(6)">
+                            <img 
+                                src="1bb3b54d-a235-4b8c-825b-f4e833711af3.jpg" 
+                                alt="منصة التجارة الإلكترونية Brandfull للمنتجات والماركات العالمية" 
+                                onerror="this.onerror=null; this.src='https://placehold.co/800x600/0f172a/fb923c?text=Brandfull+Platform';"
+                                class="w-full h-64 sm:h-72 object-contain bg-[#132232] p-3 transition-transform duration-500 group-hover:scale-105"
+                            >
+                            <span class="absolute top-3 right-3 px-3 py-1 rounded-lg bg-orange-600/90 backdrop-blur-md text-white text-[11px] font-bold shadow">
+                                منصة تجارة إلكترونية
+                            </span>
+                        </div>
+                        <div class="lg:col-span-7 p-6 sm:p-8 space-y-4">
+                            <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-400">
+                                <span class="text-orange-400 font-bold">الماركات العالمية والمنتجات الفاخرة</span>
+                                <span class="px-3 py-1 rounded-full bg-slate-900 border border-slate-700 text-slate-300">Tabby & بوابات الدفع الإلكتروني</span>
+                            </div>
+                            <h3 class="text-xl sm:text-2xl font-extrabold text-white leading-snug">
+                                منصة التجارة الإلكترونية "Brandfull" للماركات العالمية
+                            </h3>
+                            <p class="text-sm text-slate-300 font-tajawal leading-relaxed">
+                                بناء وتطوير منصة متكاملة لبيع وشراء الماركات العالمية الفاخرة مع نظام فحص الأصالة، تصنيفات العلامات التجارية، وتكامل سلس مع بوابات الدفع والتقسيط مثل Tabby لتوفير تجربة تسوق عالمية المستوى.
+                            </p>
+                            <div class="pt-2 flex flex-wrap items-center gap-3">
+                        <button type="button" onclick="openCaseModal(6)" class="px-6 py-3 rounded-xl bg-gradient-to-r from-purple-600 to-blue-600 hover:opacity-95 text-white font-bold text-xs sm:text-sm transition inline-flex items-center gap-2 cursor-pointer shadow-lg shadow-purple-600/20">
+                            <span>عرض الصورة الكاملة وتفاصيل المشروع</span>
+                            <i class="fa-solid fa-expand text-xs"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </article>
+
+    </div>
+</div>
+</section>
+
+    <!-- Client Testimonials Section (آراء العملاء) -->
+    <section id="testimonials" class="relative py-20 lg:py-28 z-10 bg-[#080c1a]/75 border-t border-slate-800/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto mb-12 space-y-4">
+                <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs font-bold">
+                    <i class="fa-solid fa-star"></i>
+                    <span>شهادات نعتز بها</span>
+                </span>
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-black text-white">
+                    ماذا يقول عملاؤنا <span class="gradient-text-gold">عن النتائج؟</span>
+                </h2>
+                <p class="text-slate-400 text-base sm:text-lg font-tajawal">
+                    آراء حقيقية لرواد أعمال وأصحاب متاجر إلكترونية وشركات في السعودية ومصر والإمارات حققوا قفزات ملموسة في الزيارات والمبيعات.
+                </p>
+            </div>
+
+            <!-- Overall Trust & Rating Summary Bar -->
+            <div class="glass-card rounded-3xl p-6 sm:p-8 mb-12 border border-amber-500/25">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-center text-center md:text-right">
+                    <div class="flex flex-col sm:flex-row items-center justify-center md:justify-start gap-4">
+                        <div class="w-16 h-16 rounded-2xl bg-amber-500/15 border border-amber-500/30 flex items-center justify-center text-amber-400 text-2xl font-black shrink-0">
+                            4.9
+                        </div>
+                        <div>
+                            <div class="flex items-center justify-center md:justify-start gap-1 text-amber-400 text-sm mb-1">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="text-white font-extrabold text-base">تقييم عام 4.9 من 5 نجوم</p>
+                            <p class="text-xs text-slate-400 font-tajawal">بناءً على +150 مشروع واستشارة مكتملة</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center justify-center gap-3 border-y md:border-y-0 md:border-x border-slate-800 py-4 md:py-0">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center text-xl shrink-0">
+                            <i class="fa-solid fa-circle-check"></i>
+                        </div>
+                        <div class="text-right">
+                            <p class="text-white font-extrabold text-base">100% التزام بالجودة والمواعيد</p>
+                            <p class="text-xs text-slate-400 font-tajawal">تقارير دورية شفافة ونتائج قابلة للقياس</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center justify-center md:justify-end">
+                        <a href="#contact" class="px-6 py-3.5 rounded-xl bg-gradient-to-r from-amber-500 to-orange-600 hover:opacity-95 text-slate-950 font-extrabold text-sm shadow-lg shadow-amber-500/20 transition transform hover:-translate-y-0.5 inline-flex items-center gap-2">
+                            <span>انضم لقائمة عملائنا الناجحين</span>
+                            <i class="fa-solid fa-arrow-left text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Filter Tabs for Testimonials -->
+            <div class="flex flex-wrap items-center justify-center gap-2.5 mb-10" id="testimonial-filters">
+                <button type="button" data-tfilter="all" class="tfilter-btn active px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-purple-600 text-white transition cursor-pointer">
+                    جميع التقييمات (6)
+                </button>
+                <button type="button" data-tfilter="seo" class="tfilter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-900 text-slate-300 border border-slate-700 hover:border-purple-500 transition cursor-pointer">
+                    نتائج SEO وتصدر جوجل
+                </button>
+                <button type="button" data-tfilter="store" class="tfilter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-900 text-slate-300 border border-slate-700 hover:border-purple-500 transition cursor-pointer">
+                    تطوير المواقع والمتاجر
+                </button>
+                <button type="button" data-tfilter="ads" class="tfilter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-900 text-slate-300 border border-slate-700 hover:border-purple-500 transition cursor-pointer">
+                    السوشيال ميديا والحملات
+                </button>
+            </div>
+
+            <!-- Testimonials Grid -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-7" id="testimonials-grid">
+                
+                <!-- Testimonial 1 -->
+                <article class="testimonial-card glass-card rounded-3xl p-7 flex flex-col justify-between relative" data-tcategory="seo">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="flex items-center gap-1 text-amber-400 text-sm">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-purple-500/15 border border-purple-500/30 text-purple-300 text-[11px] font-bold">
+                                SEO وتصدر جوجل
+                            </span>
+                        </div>
+                        <p class="text-slate-200 font-tajawal text-sm sm:text-base leading-relaxed mb-6">
+                            "بفضل الله ثم خبرة المهندس أسامة الإمام، انتقل متجرنا من الصفحة الرابعة إلى المراكز الثلاثة الأولى في جوجل السعودية على أهم كلمات العود والهدايا، وتضاعفت الطلبات العضوية خلال 4 أشهر فقط دون زيادة ميزانية الإعلانات."
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between gap-3">
+                        <div class="flex items-center gap-3">
+                            <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-amber-500 to-orange-600 text-slate-950 font-black flex items-center justify-center text-sm shrink-0">
+                                ع.ش
+                            </div>
+                            <div>
+                                <h4 class="text-white font-extrabold text-sm">عبدالرحمن الشهري</h4>
+                                <p class="text-xs text-slate-400">مؤسس متجر إكسير للعود • جدة، السعودية</p>
+                            </div>
+                        </div>
+                        <span class="text-emerald-400 text-xs font-bold flex items-center gap-1 shrink-0" title="عميل موثق">
+                            <i class="fa-solid fa-circle-check"></i>
+                        </span>
+                    </div>
+                </article>
+
+                <!-- Testimonial 2 -->
+                <article class="testimonial-card glass-card rounded-3xl p-7 flex flex-col justify-between relative" data-tcategory="store">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="flex items-center gap-1 text-amber-400 text-sm">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-cyan-500/15 border border-cyan-500/30 text-cyan-300 text-[11px] font-bold">
+                                تطوير متجر سلة
+                            </span>
+                        </div>
+                        <p class="text-slate-200 font-tajawal text-sm sm:text-base leading-relaxed mb-6">
+                            "تعامل راقٍ واحترافية عالية جدًا. أعاد المهندس أسامة تصميم وتطوير متجرنا للعبايات بالكامل، وأصبحت سرعة التصفح على الجوال ممتازة جدًا مما رفع معدل إتمام السلات بنسبة 45% من أول شهر."
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between gap-3">
+                        <div class="flex items-center gap-3">
+                            <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-pink-500 to-purple-600 text-white font-black flex items-center justify-center text-sm shrink-0">
+                                ن.ع
+                            </div>
+                            <div>
+                                <h4 class="text-white font-extrabold text-sm">نورة العتيبي</h4>
+                                <p class="text-xs text-slate-400">مديرة علامة ذا بيرل • الرياض، السعودية</p>
+                            </div>
+                        </div>
+                        <span class="text-emerald-400 text-xs font-bold flex items-center gap-1 shrink-0" title="عميل موثق">
+                            <i class="fa-solid fa-circle-check"></i>
+                        </span>
+                    </div>
+                </article>
+
+                <!-- Testimonial 3 -->
+                <article class="testimonial-card glass-card rounded-3xl p-7 flex flex-col justify-between relative" data-tcategory="seo">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="flex items-center gap-1 text-amber-400 text-sm">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 text-[11px] font-bold">
+                                Technical SEO
+                            </span>
+                        </div>
+                        <p class="text-slate-200 font-tajawal text-sm sm:text-base leading-relaxed mb-6">
+                            "أكثر ما يميز أسامة الإمام أنه يجمع بين البرمجة والسيو في آنٍ واحد. اكتشف أخطاء تقنية في الأرشفة لم ينتبه لها أحد قبله، وبعد إصلاحها قفزت مرات الظهور في Search Console لأكثر من مليون ونصف ظهور."
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between gap-3">
+                        <div class="flex items-center gap-3">
+                            <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-blue-600 to-cyan-500 text-white font-black flex items-center justify-center text-sm shrink-0">
+                                ط.م
+                            </div>
+                            <div>
+                                <h4 class="text-white font-extrabold text-sm">طارق المنصوري</h4>
+                                <p class="text-xs text-slate-400">المدير التنفيذي لمنصة تقنية • دبي، الإمارات</p>
+                            </div>
+                        </div>
+                        <span class="text-emerald-400 text-xs font-bold flex items-center gap-1 shrink-0" title="عميل موثق">
+                            <i class="fa-solid fa-circle-check"></i>
+                        </span>
+                    </div>
+                </article>
+
+                <!-- Testimonial 4 -->
+                <article class="testimonial-card glass-card rounded-3xl p-7 flex flex-col justify-between relative" data-tcategory="store">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="flex items-center gap-1 text-amber-400 text-sm">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-blue-500/15 border border-blue-500/30 text-blue-300 text-[11px] font-bold">
+                                برمجة منصات
+                            </span>
+                        </div>
+                        <p class="text-slate-200 font-tajawal text-sm sm:text-base leading-relaxed mb-6">
+                            "نفذ لنا منصة Brandfull للماركات العالمية بمستوى يفوق التوقعات من حيث السرعة والأمان وتكامل بوابات التقسيط، مع متابعة مستمرة ودعم فني سريع في كل خطوة."
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between gap-3">
+                        <div class="flex items-center gap-3">
+                            <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-indigo-500 to-purple-600 text-white font-black flex items-center justify-center text-sm shrink-0">
+                                ك.س
+                            </div>
+                            <div>
+                                <h4 class="text-white font-extrabold text-sm">كريم السعدني</h4>
+                                <p class="text-xs text-slate-400">مؤسس منصة Brandfull • القاهرة، مصر</p>
+                            </div>
+                        </div>
+                        <span class="text-emerald-400 text-xs font-bold flex items-center gap-1 shrink-0" title="عميل موثق">
+                            <i class="fa-solid fa-circle-check"></i>
+                        </span>
+                    </div>
+                </article>
+
+                <!-- Testimonial 5 -->
+                <article class="testimonial-card glass-card rounded-3xl p-7 flex flex-col justify-between relative" data-tcategory="ads">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="flex items-center gap-1 text-amber-400 text-sm">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-amber-500/15 border border-amber-500/30 text-amber-300 text-[11px] font-bold">
+                                حملات تيك توك وسوشيال
+                            </span>
+                        </div>
+                        <p class="text-slate-200 font-tajawal text-sm sm:text-base leading-relaxed mb-6">
+                            "إدارة احترافية لحسابات السوشيال ميديا وحملات تيك توك لمتجرنا الرقمي. انخفضت تكلفة الاستحواذ على العميل بشكل ملحوظ وحققنا أعلى مبيعات شهرية منذ إطلاق المتجر."
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between gap-3">
+                        <div class="flex items-center gap-3">
+                            <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-emerald-500 to-teal-600 text-white font-black flex items-center justify-center text-sm shrink-0">
+                                ف.ح
+                            </div>
+                            <div>
+                                <h4 class="text-white font-extrabold text-sm">فهد الحربي</h4>
+                                <p class="text-xs text-slate-400">صاحب متجر ألعاب وبطاقات رقمية • الدمام</p>
+                            </div>
+                        </div>
+                        <span class="text-emerald-400 text-xs font-bold flex items-center gap-1 shrink-0" title="عميل موثق">
+                            <i class="fa-solid fa-circle-check"></i>
+                        </span>
+                    </div>
+                </article>
+
+                <!-- Testimonial 6 -->
+                <article class="testimonial-card glass-card rounded-3xl p-7 flex flex-col justify-between relative" data-tcategory="seo">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="flex items-center gap-1 text-amber-400 text-sm">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-purple-500/15 border border-purple-500/30 text-purple-300 text-[11px] font-bold">
+                                سيو المتاجر الإلكترونية
+                            </span>
+                        </div>
+                        <p class="text-slate-200 font-tajawal text-sm sm:text-base leading-relaxed mb-6">
+                            "استثمرنا مع المهندس أسامة في تهيئة متجر العطور لمحركات البحث، والنتيجة كانت تصدر عشرات العطور والماركات في جوجل وزيادة مستمرة في المبيعات اليومية بكل احترافية."
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between gap-3">
+                        <div class="flex items-center gap-3">
+                            <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-purple-600 to-pink-600 text-white font-black flex items-center justify-center text-sm shrink-0">
+                                س.ق
+                            </div>
+                            <div>
+                                <h4 class="text-white font-extrabold text-sm">سلمان القحطاني</h4>
+                                <p class="text-xs text-slate-400">مؤسس متجر عطور فاخرة • جدة، السعودية</p>
+                            </div>
+                        </div>
+                        <span class="text-emerald-400 text-xs font-bold flex items-center gap-1 shrink-0" title="عميل موثق">
+                            <i class="fa-solid fa-circle-check"></i>
+                        </span>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Lead Generation Section (تواصل معي) -->
+    <section id="contact" class="relative py-20 lg:py-28 z-10 border-t border-slate-800/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-start">
+                
+                <!-- Right Info Column -->
+                <div class="lg:col-span-5 space-y-6">
+                    <span class="inline-block px-4 py-1.5 rounded-full bg-purple-500/10 border border-purple-500/30 text-purple-300 text-xs font-bold">
+                        ابدأ رحلة النجاح الرقمي اليوم
+                    </span>
+                    <h2 class="text-3xl sm:text-4xl font-black text-white leading-tight">
+                        هل أنت مستعد لقيادة مشروعك نحو <span class="gradient-text">الصفحة الأولى؟</span>
+                    </h2>
+                    <p class="text-slate-300 font-tajawal text-base leading-relaxed">
+                        سواء كنت ترغب في بناء موقع أو متجر إلكتروني جديد، أو تصدر نتائج البحث في مجالك، يسعدني سماع تفاصيل مشروعك وتقديم خطة عمل واضحة ومخصصة لك.
+                    </p>
+
+                    <!-- Regional Coverage Box -->
+                    <div class="glass-card rounded-2xl p-6 space-y-4 border border-cyan-500/20">
+                        <h3 class="text-base font-extrabold text-white flex items-center gap-2">
+                            <i class="fa-solid fa-earth-americas text-cyan-400"></i>
+                            <span>نطاق تقديم الخدمات والاستشارات:</span>
+                        </h3>
+                        <p class="text-sm text-slate-300 font-tajawal leading-relaxed">
+                            نخدم عملاءنا عن بُعد وبشكل مباشر في:
+                            <strong class="text-amber-400">جدة، الرياض، كافة مدن المملكة العربية السعودية، مصر، الإمارات العربية المتحدة، وجميع دول الخليج والشرق الأوسط.</strong>
+                        </p>
+                    </div>
+
+                    <!-- Direct Contact Channels -->
+                    <div class="space-y-3 pt-2">
+                        <a href="https://wa.me/201272434128?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%85%D9%87%D9%86%D8%AF%D8%B3%20%D8%A3%D8%B3%D8%A7%D9%85%D8%A9%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A8%D8%B1%D9%85%D8%AC%D8%A9%20%D9%88%D8%A7%D9%84%D8%B3%D9%8A%D9%88" target="_blank" rel="noopener noreferrer" class="glass-card rounded-2xl p-4 flex items-center gap-4 hover:border-emerald-500/50 transition group">
+                            <div class="w-12 h-12 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-2xl group-hover:scale-110 transition-transform shrink-0">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </div>
+                            <div>
+                                <span data-i18n="contact_wa_sub" class="block text-xs text-slate-400">تواصل سريع ومباشر عبر واتساب</span>
+                                <span class="font-extrabold text-white text-base" dir="ltr">+20 127 243 4128</span>
+                            </div>
+                        </a>
+
+                        <div class="glass-card rounded-2xl p-4 flex items-center justify-between gap-3 hover:border-purple-500/50 transition group">
+                            <a href="mailto:osamaemam258@gmail.com" class="flex items-center gap-4 min-w-0">
+                                <div class="w-12 h-12 rounded-xl bg-purple-500/20 text-purple-400 flex items-center justify-center text-xl group-hover:scale-110 transition-transform shrink-0">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+                                <div class="min-w-0">
+                                    <span data-i18n="contact_email_sub" class="block text-xs text-slate-400">البريد الإلكتروني الرسمي</span>
+                                    <span class="font-bold text-white text-sm sm:text-base truncate block" dir="ltr">osamaemam258@gmail.com</span>
+                                </div>
+                            </a>
+                            <button type="button" id="copy-email-btn" onclick="copyEmailAddress()" title="نسخ البريد الإلكتروني" class="px-3 py-2 rounded-xl bg-slate-900 hover:bg-purple-600 border border-slate-700 text-slate-300 hover:text-white text-xs font-bold transition flex items-center gap-1.5 shrink-0 cursor-pointer">
+                                <i class="fa-regular fa-copy"></i>
+                                <span id="copy-email-text" data-i18n="copy_btn">نسخ</span>
+                            </button>
+                        </div>
+
+                        <a href="https://linkedin.com/in/osama-el-emam-384ba2282" target="_blank" rel="noopener noreferrer" class="glass-card rounded-2xl p-4 flex items-center justify-between gap-4 hover:border-[#0a66c2] transition group">
+                            <div class="flex items-center gap-4 min-w-0">
+                                <div class="w-12 h-12 rounded-xl bg-[#0a66c2]/20 text-[#60a5fa] flex items-center justify-center text-xl group-hover:scale-110 transition-transform shrink-0">
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </div>
+                                <div class="min-w-0">
+                                    <span data-i18n="contact_li_sub" class="block text-xs text-slate-400">حساب لينكد إن الرسمي (LinkedIn)</span>
+                                    <span class="font-bold text-white text-xs sm:text-sm truncate block" dir="ltr">linkedin.com/in/osama-el-emam-384ba2282</span>
+                                </div>
+                            </div>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate-400 group-hover:text-white shrink-0"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Left Lead Generation Form -->
+                <div class="lg:col-span-7">
+                    <div class="glass-card rounded-3xl p-7 sm:p-10 border border-purple-500/30 shadow-2xl">
+                        <h3 class="text-2xl font-extrabold text-white mb-2">اطلب استشارتك أو عرض سعر لمشروعك</h3>
+                        <p class="text-sm text-slate-400 mb-6 font-tajawal">املأ البيانات التالية وسأتواصل معك خلال أقل من 24 ساعة.</p>
+
+                        <form id="lead-form" class="space-y-5">
+                            <div class="grid sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="client-name" class="block text-sm font-bold text-slate-300 mb-2">الاسم الكريم *</label>
+                                    <input type="text" id="client-name" required placeholder="مثال: محمد العتيبي" class="w-full px-4 py-3.5 rounded-xl bg-slate-950/90 border border-slate-700 focus:border-purple-500 focus:ring-2 focus:ring-purple-500/20 text-white placeholder-slate-500 outline-none transition">
+                                </div>
+                                <div>
+                                    <label for="client-phone" class="block text-sm font-bold text-slate-300 mb-2">رقم الواتساب (مع مفتاح الدولة) *</label>
+                                    <input type="tel" id="client-phone" required placeholder="مثال: +966 5X XXX XXXX" dir="ltr" class="w-full px-4 py-3.5 rounded-xl bg-slate-950/90 border border-slate-700 focus:border-purple-500 focus:ring-2 focus:ring-purple-500/20 text-white placeholder-slate-500 text-right outline-none transition">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="service-type" class="block text-sm font-bold text-slate-300 mb-2">نوع الخدمة المطلوبة *</label>
+                                <select id="service-type" required class="w-full px-4 py-3.5 rounded-xl bg-slate-950/90 border border-slate-700 focus:border-purple-500 focus:ring-2 focus:ring-purple-500/20 text-white outline-none transition">
+                                    <option value="تحسين محركات البحث SEO">تحسين محركات البحث SEO وتصدر جوجل</option>
+                                    <option value="تطوير المواقع والمتاجر الإلكترونية">تطوير موقع إلكتروني أو متجر (سلة / ووردبريس / برمجة خاصة)</option>
+                                    <option value="إدارة السوشيال ميديا والحملات الإعلانية">إدارة السوشيال ميديا والحملات الإعلانية (تيك توك / جوجل)</option>
+                                    <option value="الاستشارات التقنية والتسويقية">استشارة تقنية وتسويقية متكاملة</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="project-details" class="block text-sm font-bold text-slate-300 mb-2">تفاصيل المشروع أو رابط الموقع الحالي</label>
+                                <textarea id="project-details" rows="4" placeholder="اكتب نبذة مختصرة عن مشروعك، أهدافك، أو رابط موقعك الحالي لتحليله..." class="w-full px-4 py-3.5 rounded-xl bg-slate-950/90 border border-slate-700 focus:border-purple-500 focus:ring-2 focus:ring-purple-500/20 text-white placeholder-slate-500 outline-none transition"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full py-4 rounded-xl bg-gradient-to-r from-purple-600 via-blue-600 to-cyan-500 hover:opacity-95 text-white font-extrabold text-base shadow-xl shadow-purple-600/25 flex items-center justify-center gap-2 transition transform hover:-translate-y-0.5 cursor-pointer">
+                                <i class="fa-brands fa-whatsapp text-xl"></i>
+                                <span>إرسال الطلب عبر واتساب مباشرة</span>
+                            </button>
+                        </form>
+
+                        <!-- Instant Confirmation Message Box (Hidden by default) -->
+                        <div id="form-success" class="hidden mt-6 p-5 rounded-2xl bg-emerald-950/80 border border-emerald-500/40 text-emerald-200 space-y-3">
+                            <div class="flex items-center gap-2.5 font-extrabold text-emerald-400 text-lg">
+                                <i class="fa-solid fa-circle-check text-xl"></i>
+                                <span>تم تجهيز طلبك بنجاح!</span>
+                            </div>
+                            <p id="success-message-text" class="text-sm font-tajawal leading-relaxed"></p>
+                            <a id="direct-wa-fallback" href="https://wa.me/201272434128" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs transition">
+                                <i class="fa-brands fa-whatsapp text-base"></i>
+                                <span>اضغط هنا لفتح محادثة واتساب إذا لم تفتح تلقائيًا</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <!-- DEDICATED BLOG PAGE VIEW (قسم المدونة المستقل) -->
+    <section id="blog-page-view" class="hidden relative pt-32 pb-24 min-h-screen z-10 hero-glow">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Top Navigation Breadcrumb & Back Button -->
+            <div class="flex flex-wrap items-center justify-between gap-4 mb-10 pb-6 border-b border-slate-800/80">
+                <div class="flex items-center gap-2 text-xs sm:text-sm text-slate-400 font-bold">
+                    <button type="button" onclick="showMainView('home')" class="hover:text-cyan-400 transition cursor-pointer">الرئيسية</button>
+                    <i class="fa-solid fa-chevron-left text-[10px]"></i>
+                    <span class="text-purple-400">المدونة التقنية والسيو</span>
+                </div>
+                <button type="button" onclick="showMainView('home')" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-slate-900 hover:bg-purple-600 border border-slate-700 hover:border-purple-500 text-white font-bold text-xs sm:text-sm transition cursor-pointer">
+                    <i class="fa-solid fa-arrow-right"></i>
+                    <span>العودة للصفحة الرئيسية</span>
+                </button>
+            </div>
+
+            <!-- Blog Hero Header -->
+            <div class="text-center max-w-3xl mx-auto mb-12 space-y-4">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs font-bold">
+                    المعرفة والخبرة التطبيقية
+                </span>
+                <h1 class="text-3xl sm:text-5xl font-black text-white">
+                    أحدث المقالات في <span class="gradient-text">البرمجة والسيو</span>
+                </h1>
+                <p class="text-slate-400 text-base sm:text-lg font-tajawal">
+                    خلاصة خبرة +12 عامًا في تحسين محركات البحث وتطوير الويب لمساعدتك على اتخاذ قرارات رقمية صائبة وتصدر نتائج البحث.
+                </p>
+            </div>
+
+            <!-- Blog Category Filters -->
+            <div class="flex flex-wrap items-center justify-center gap-2.5 mb-12" id="blog-filters">
+                <button type="button" data-bfilter="all" class="bfilter-btn active px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-purple-600 text-white transition cursor-pointer">
+                    جميع المقالات (4)
+                </button>
+                <button type="button" data-bfilter="seo" class="bfilter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-900 text-slate-300 border border-slate-700 hover:border-purple-500 transition cursor-pointer">
+                    استراتيجيات SEO
+                </button>
+                <button type="button" data-bfilter="tech" class="bfilter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-900 text-slate-300 border border-slate-700 hover:border-purple-500 transition cursor-pointer">
+                    السيو التقني والبرمجة
+                </button>
+                <button type="button" data-bfilter="ecom" class="bfilter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-900 text-slate-300 border border-slate-700 hover:border-purple-500 transition cursor-pointer">
+                    التجارة الإلكترونية
+                </button>
+            </div>
+
+            <!-- Blog Articles Grid -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" id="blog-grid">
+                <!-- Article 1 -->
+                <article class="blog-card glass-card rounded-3xl p-7 flex flex-col justify-between" data-bcategory="seo">
+                    <div>
+                        <div class="flex items-center justify-between text-xs text-slate-400 mb-5">
+                            <span class="px-3 py-1 rounded-full bg-purple-500/15 text-purple-300 font-bold">استراتيجيات SEO</span>
+                            <span><i class="fa-regular fa-clock ml-1"></i> 5 دقائق للقراءة</span>
+                        </div>
+                        <h3 class="text-xl font-extrabold text-white mb-3 leading-snug">
+                            كيف تتصدر نتائج البحث في السوق السعودي؟ دليل عملي لعام 2026
+                        </h3>
+                        <p class="text-sm text-slate-400 font-tajawal leading-relaxed mb-6">
+                            تعرف على أهم العوامل التي تتحكم في ترتيب المواقع والمتاجر في جوجل السعودية، وكيفية استهداف الكلمات المفتاحية المحلية بذكاء.
+                        </p>
+                    </div>
+                    <button type="button" onclick="openBlogModal(0)" class="inline-flex items-center gap-2 text-cyan-400 font-bold text-sm hover:text-cyan-300 transition cursor-pointer">
+                        <span>اقرأ المقال كاملًا</span>
+                        <i class="fa-solid fa-arrow-left text-xs"></i>
+                    </button>
+                </article>
+
+                <!-- Article 2 -->
+                <article class="blog-card glass-card rounded-3xl p-7 flex flex-col justify-between" data-bcategory="tech">
+                    <div>
+                        <div class="flex items-center justify-between text-xs text-slate-400 mb-5">
+                            <span class="px-3 py-1 rounded-full bg-blue-500/15 text-blue-300 font-bold">السيو التقني والبرمجة</span>
+                            <span><i class="fa-regular fa-clock ml-1"></i> 4 دقائق للقراءة</span>
+                        </div>
+                        <h3 class="text-xl font-extrabold text-white mb-3 leading-snug">
+                            أهمية سرعة الموقع Core Web Vitals في ترتيب جوجل وزيادة المبيعات
+                        </h3>
+                        <p class="text-sm text-slate-400 font-tajawal leading-relaxed mb-6">
+                            كيف يؤثر كل جزء من الثانية في تأخير تحميل موقعك على معدل الارتداد وترتيبك في محركات البحث، وأهم الحلول البرمجية لتسريع موقعك.
+                        </p>
+                    </div>
+                    <button type="button" onclick="openBlogModal(1)" class="inline-flex items-center gap-2 text-cyan-400 font-bold text-sm hover:text-cyan-300 transition cursor-pointer">
+                        <span>اقرأ المقال كاملًا</span>
+                        <i class="fa-solid fa-arrow-left text-xs"></i>
+                    </button>
+                </article>
+
+                <!-- Article 3 -->
+                <article class="blog-card glass-card rounded-3xl p-7 flex flex-col justify-between" data-bcategory="ecom">
+                    <div>
+                        <div class="flex items-center justify-between text-xs text-slate-400 mb-5">
+                            <span class="px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-300 font-bold">التجارة الإلكترونية</span>
+                            <span><i class="fa-regular fa-clock ml-1"></i> 6 دقائق للقراءة</span>
+                        </div>
+                        <h3 class="text-xl font-extrabold text-white mb-3 leading-snug">
+                            استراتيجيات السيو للمتاجر الإلكترونية (سلة وووردبريس) لمضاعفة الأرباح
+                        </h3>
+                        <p class="text-sm text-slate-400 font-tajawal leading-relaxed mb-6">
+                            خطوات عملية لتهيئة صفحات المنتجات والأقسام، وبناء روابط داخلية قوية تجعل متجرك يتصدر نتائج البحث دون الاعتماد الكلي على الإعلانات.
+                        </p>
+                    </div>
+                    <button type="button" onclick="openBlogModal(2)" class="inline-flex items-center gap-2 text-cyan-400 font-bold text-sm hover:text-cyan-300 transition cursor-pointer">
+                        <span>اقرأ المقال كاملًا</span>
+                        <i class="fa-solid fa-arrow-left text-xs"></i>
+                    </button>
+                </article>
+
+                <!-- Article 4 -->
+                <article class="blog-card glass-card rounded-3xl p-7 flex flex-col justify-between" data-bcategory="tech">
+                    <div>
+                        <div class="flex items-center justify-between text-xs text-slate-400 mb-5">
+                            <span class="px-3 py-1 rounded-full bg-amber-500/15 text-amber-300 font-bold">البيانات المنظمة Schema</span>
+                            <span><i class="fa-regular fa-clock ml-1"></i> 5 دقائق للقراءة</span>
+                        </div>
+                        <h3 class="text-xl font-extrabold text-white mb-3 leading-snug">
+                            كيف تضاعف نسبة النقر CTR باستخدام البيانات المنظمة Schema Markup؟
+                        </h3>
+                        <p class="text-sm text-slate-400 font-tajawal leading-relaxed mb-6">
+                            دليل تقني مبسط لإظهار نجوم التقييم والأسعار والأسئلة الشائعة مباشرة في نتائج بحث جوجل لجذب انتباه الباحثين قبل منافسيك.
+                        </p>
+                    </div>
+                    <button type="button" onclick="openBlogModal(3)" class="inline-flex items-center gap-2 text-cyan-400 font-bold text-sm hover:text-cyan-300 transition cursor-pointer">
+                        <span>اقرأ المقال كاملًا</span>
+                        <i class="fa-solid fa-arrow-left text-xs"></i>
+                    </button>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="relative z-10 bg-[#04060e] border-t border-slate-800/80 pt-14 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-10 pb-10 border-b border-slate-800/70">
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-purple-600 to-cyan-500 flex items-center justify-center text-white font-black text-lg">
+                            OE
+                        </div>
+                        <div>
+                            <span class="font-extrabold text-lg text-white block leading-none">أسامة الإمام</span>
+                            <span class="text-xs text-cyan-400 font-semibold" dir="ltr">Osama El Emam</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-400 font-tajawal leading-relaxed">
+                        مهندس برمجيات و خبير تحسين محركات البحث SEO بخبرة +12 عامًا. نطور مشاريعك تقنيًا ونقودها لتصدر نتائج البحث في السعودية ومصر والإمارات والشرق الأوسط.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="font-extrabold text-white mb-4">روابط سريعة</h4>
+                    <ul class="space-y-2.5 text-sm text-slate-400">
+                        <li><a href="#home" onclick="showMainView('home')" class="hover:text-cyan-400 transition">الرئيسية</a></li>
+                        <li><a href="#about" onclick="showMainView('about')" class="hover:text-cyan-400 transition">من أنا</a></li>
+                        <li><a href="#services" onclick="showMainView('services')" class="hover:text-cyan-400 transition">خدماتي المتكاملة</a></li>
+                        <li><a href="#portfolio" onclick="showMainView('portfolio')" class="hover:text-cyan-400 transition">نماذج الأعمال</a></li>
+                        <li><a href="#testimonials" onclick="showMainView('testimonials')" class="hover:text-cyan-400 transition">آراء العملاء</a></li>
+                        <li><button type="button" onclick="openBlogView()" class="hover:text-cyan-400 transition cursor-pointer">المدونة التقنية والسيو</button></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-extrabold text-white mb-4">تواصل وتابعني</h4>
+                    <div class="flex items-center gap-3 mb-4">
+                        <a href="https://wa.me/201272434128" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="w-10 h-10 rounded-xl bg-slate-900 border border-slate-800 hover:border-emerald-500 flex items-center justify-center text-emerald-400 hover:text-white transition">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                        </a>
+                        <a href="mailto:osamaemam258@gmail.com" aria-label="Email" class="w-10 h-10 rounded-xl bg-slate-900 border border-slate-800 hover:border-purple-500 flex items-center justify-center text-purple-400 hover:text-white transition">
+                            <i class="fa-solid fa-envelope"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/osama-el-emam-384ba2282" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="w-10 h-10 rounded-xl bg-slate-900 border border-slate-800 hover:border-[#0a66c2] flex items-center justify-center text-[#60a5fa] hover:text-white transition">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="#contact" aria-label="TikTok" class="w-10 h-10 rounded-xl bg-slate-900 border border-slate-800 hover:border-purple-500 flex items-center justify-center text-slate-300 hover:text-white transition">
+                            <i class="fa-brands fa-tiktok"></i>
+                        </a>
+                    </div>
+                    <p class="text-xs text-slate-300 font-bold mb-1" dir="ltr">WhatsApp: +20 127 243 4128</p>
+                    <p class="text-xs text-cyan-400 font-bold mb-1" dir="ltr">
+                        <a href="mailto:osamaemam258@gmail.com" class="hover:underline">osamaemam258@gmail.com</a>
+                    </p>
+                    <p class="text-xs text-[#60a5fa] font-bold mb-2" dir="ltr">
+                        <a href="https://linkedin.com/in/osama-el-emam-384ba2282" target="_blank" rel="noopener noreferrer" class="hover:underline">LinkedIn: osama-el-emam-384ba2282</a>
+                    </p>
+                    <p data-i18n="footer_avail" class="text-xs text-slate-500 font-tajawal">
+                        متاح لاستقبال المشاريع الجديدة والاستشارات التقنية والتسويقية.
+                    </p>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+                <p data-i18n="footer_rights">© 2026 جميع الحقوق محفوظة لـ أسامة الإمام (Osama El Emam).</p>
+                <p data-i18n="footer_role">مهندس برمجيات و خبير تحسين محركات البحث SEO</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Action Button -->
+    <a href="https://wa.me/201272434128?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%85%D9%87%D9%86%D8%AF%D8%B3%20%D8%A3%D8%B3%D8%A7%D9%85%D8%A9%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%83" target="_blank" rel="noopener noreferrer" aria-label="تواصل عبر واتساب" class="fixed bottom-6 left-6 z-50 flex items-center gap-3 px-4 py-3.5 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold shadow-2xl shadow-emerald-600/40 transition-all transform hover:scale-105 group">
+        <i class="fa-brands fa-whatsapp text-2xl"></i>
+        <span data-i18n="floating_wa" class="hidden sm:inline text-sm">تواصل واتساب</span>
+    </a>
+
+    <!-- Interactive Modal for Case Studies & Blog Articles -->
+    <div id="content-modal" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-md flex items-center justify-center p-4">
+        <div class="glass-card bg-[#0b1122] rounded-3xl max-w-4xl w-full max-h-[90vh] overflow-y-auto p-6 sm:p-8 border border-purple-500/40 relative shadow-2xl">
+            <button type="button" id="close-modal-btn" aria-label="إغلاق" class="sticky top-0 float-left z-10 w-10 h-10 rounded-xl bg-slate-800 hover:bg-rose-600 text-slate-300 hover:text-white flex items-center justify-center transition shadow-lg cursor-pointer">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+            <div id="modal-body" class="space-y-5 pt-2 clear-both">
+                <!-- Dynamic content injected via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript Interactivity -->
+    <script>
+        // Bilingual Dictionary & Language Toggle Engine (AR <-> EN)
+        let currentLang = 'ar';
+
+        const skillDescriptions = {
+            ar: {
+                skill_1: 'تهيئة البنية البرمجية لمحركات البحث، إصلاح أخطاء الزحف والأرشفة، وتحسين Schema Markup.',
+                skill_2: 'تطوير مواقع وتطبيقات ويب مخصصة بأحدث التقنيات البرمجية وبأعلى معايير الأمان والسرعة.',
+                skill_3: 'تحسين متاجر سلة وزد وووردبريس لتصدر الكلمات الشرائية وزيادة المبيعات العضوية.',
+                skill_4: 'تحقيق درجات خضراء (+95) في مؤشرات أداء الويب الأساسية من جوجل لسرعة تحميل خاطفة.',
+                skill_5: 'إدارة حسابات التواصل الاجتماعي وتصميم حملات تيك توك وسناب وإنستغرام الممولة عالية العائد.',
+                skill_6: 'بناء خطط محتوى متوافقة مع نية البحث (Search Intent) تستهدف العملاء الجاهزين للشراء.'
+            },
+            en: {
+                skill_1: 'Optimizing code architecture for search engines, fixing crawl & indexing issues, and implementing Schema Markup.',
+                skill_2: 'Building custom websites and web applications using modern tech stacks with top security and speed.',
+                skill_3: 'Optimizing Salla, Zid, and WordPress stores to rank high on buyer keywords and boost organic sales.',
+                skill_4: 'Achieving 95+ scores on Google Core Web Vitals for ultra-fast loading performance.',
+                skill_5: 'Managing social media channels and running high-ROI TikTok, Snap, and Meta ad campaigns.',
+                skill_6: 'Crafting search-intent-driven content strategies targeting high-converting audiences.'
+            }
+        };
+
+        const uiTranslations = {
+            en: {
+                nav_home: 'Home',
+                nav_about: 'About',
+                nav_services: 'Services',
+                nav_portfolio: 'Portfolio',
+                nav_testimonials: 'Testimonials',
+                nav_blog: 'Blog',
+                nav_blog_badge: 'Articles',
+                nav_blog_mobile: 'Tech & SEO Blog',
+                nav_blog_mobile_badge: 'Blog View',
+                nav_contact: 'Contact',
+                cta_consult: 'Free Consultation',
+                hero_badge: '+12 Years of Experience in Software Engineering, SEO & Digital Marketing',
+                hero_title_1: 'Software Engineer &',
+                hero_title_2: 'SEO Specialist',
+                hero_subtitle: 'I engineer your projects technically... and lead them to rank #1 in SEO',
+                hero_bio: 'With over 12 years of experience in software development, Search Engine Optimization (SEO), and social media management, I deliver end-to-end digital solutions—from building high-performing websites and optimizing them for top search rankings to creating and managing an engaging social media presence.',
+                hero_cta_wa: 'Start Your Project on WhatsApp',
+                hero_cta_services: 'Explore Services',
+                linkedin_label: 'LinkedIn Profile',
+                linkedin_profile_link: 'View LinkedIn Profile',
+                region_ksa: 'Jeddah & Riyadh (Saudi Arabia)',
+                region_egypt: 'Egypt',
+                region_uae: 'UAE & Middle East',
+                portrait_name: 'Eng. Osama El Emam',
+                portrait_exp: '+12 Yrs',
+                float_seo_sub: 'Google Rankings',
+                float_seo_val: 'Page #1 Growth',
+                float_perf_sub: 'Technical Speed',
+                stat_exp: 'Years of Experience',
+                stat_projects: 'Successful Projects & Stores',
+                stat_traffic: 'Organic Traffic Growth',
+                stat_region_title: 'Regional Reach',
+                stat_region_sub: 'KSA • Egypt • UAE • MENA',
+                about_badge: 'Your Technical & Growth Partner',
+                about_title_1: 'Why Choose',
+                about_title_name: 'Osama El Emam',
+                about_title_2: 'to Lead Your Digital Project?',
+                about_p1: 'I help you turn your idea into a complete digital project backed by technical performance, marketing optimization, and strong visibility before your target audience. Whether you are a founder, business owner, or aspiring entrepreneur, I will be your technical and marketing partner to achieve real, measurable results across Jeddah, Saudi Arabia, Egypt, the UAE, and the Middle East.',
+                about_p2: 'Combining deep software engineering expertise with search engine algorithms gives your website a real competitive edge—building a clean foundation from line one for fast speed, ideal indexing, and conversion-focused user experience.',
+                skills_heading: 'Core Expertise & Specializations:',
+                mini_card_badge: 'Tech & Growth Leadership',
+                mini_card_name: 'Osama El Emam',
+                mini_card_desc: '+12 years of experience in software engineering and SEO across Gulf and Arab markets.',
+                pillar_1_title: 'Google-Friendly Clean Code',
+                pillar_1_desc: 'Engineering clean, structured code free of technical bottlenecks that block search crawlers.',
+                pillar_2_title: 'Data-Driven Strategies',
+                pillar_2_desc: 'In-depth market and competitor research in KSA, the Gulf, and Egypt to target high-ROI keywords.',
+                pillar_3_title: 'End-to-End Solutions Under One Roof',
+                pillar_3_desc: 'No disconnect between developers and marketers—get unified technical execution and growth strategy.',
+                contact_wa_sub: 'Fast & Direct WhatsApp Support',
+                contact_email_sub: 'Official Email Address',
+                contact_li_sub: 'Official LinkedIn Profile',
+                copy_btn: 'Copy',
+                footer_avail: 'Available for new projects, software builds, SEO campaigns, and consultations.',
+                footer_rights: '© 2026 All rights reserved to Osama El Emam (أسامة الإمام).',
+                footer_role: 'Software Engineer & SEO Specialist',
+                floating_wa: 'WhatsApp'
+            }
+        };
+
+        // Capture default Arabic strings on initial load
+        const defaultArabicMap = {};
+        document.querySelectorAll('[data-i18n]').forEach(el => {
+            const key = el.getAttribute('data-i18n');
+            defaultArabicMap[key] = el.textContent;
+        });
+
+        function applyLanguage(lang) {
+            currentLang = lang;
+            const htmlEl = document.documentElement;
+            const langLabel = document.getElementById('lang-toggle-label');
+
+            if (lang === 'en') {
+                htmlEl.setAttribute('lang', 'en');
+                htmlEl.setAttribute('dir', 'ltr');
+                langLabel.textContent = 'عربي';
+
+                document.querySelectorAll('[data-i18n]').forEach(el => {
+                    const key = el.getAttribute('data-i18n');
+                    if (uiTranslations.en[key]) {
+                        el.textContent = uiTranslations.en[key];
+                    }
+                });
+
+                document.getElementById('client-name').placeholder = 'e.g. Omar Al-Harbi';
+                document.getElementById('client-phone').placeholder = 'e.g. +966 5X XXX XXXX';
+                document.getElementById('project-details').placeholder = 'Share a brief overview of your project, goals, or current website URL...';
+            } else {
+                htmlEl.setAttribute('lang', 'ar');
+                htmlEl.setAttribute('dir', 'rtl');
+                langLabel.textContent = 'EN';
+
+                document.querySelectorAll('[data-i18n]').forEach(el => {
+                    const key = el.getAttribute('data-i18n');
+                    if (defaultArabicMap[key]) {
+                        el.textContent = defaultArabicMap[key];
+                    }
+                });
+
+                document.getElementById('client-name').placeholder = 'مثال: محمد العتيبي';
+                document.getElementById('client-phone').placeholder = 'مثال: +966 5X XXX XXXX';
+                document.getElementById('project-details').placeholder = 'اكتب نبذة مختصرة عن مشروعك، أهدافك، أو رابط موقعك الحالي لتحليله...';
+            }
+
+            // Refresh active skill detail box description in selected language
+            const activePill = document.querySelector('.skill-pill.active');
+            if (activePill) {
+                const skillKey = activePill.getAttribute('data-skill-key');
+                skillDetailText.textContent = skillDescriptions[lang][skillKey] || activePill.getAttribute('data-skill');
+            }
+        }
+
+        function toggleLanguage() {
+            applyLanguage(currentLang === 'ar' ? 'en' : 'ar');
+        }
+
+        // View Switcher between Main Landing Page & Dedicated Blog Section
+        const mainLandingView = document.getElementById('main-landing-view');
+        const blogPageView = document.getElementById('blog-page-view');
+
+        function openBlogView() {
+            mainLandingView.classList.add('hidden');
+            blogPageView.classList.remove('hidden');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function showMainView(sectionId) {
+            blogPageView.classList.add('hidden');
+            mainLandingView.classList.remove('hidden');
+            if (sectionId) {
+                setTimeout(() => {
+                    const targetEl = document.getElementById(sectionId);
+                    if (targetEl) {
+                        targetEl.scrollIntoView({ behavior: 'smooth' });
+                    }
+                }, 40);
+            }
+        }
+
+        // Copy Email Helper (Uses document.execCommand for iframe compatibility)
+        function copyEmailAddress() {
+            const email = 'osamaemam258@gmail.com';
+            const tempInput = document.createElement('input');
+            tempInput.value = email;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            const copyText = document.getElementById('copy-email-text');
+            const copyBtn = document.getElementById('copy-email-btn');
+            copyText.textContent = currentLang === 'en' ? 'Copied' : 'تم النسخ';
+            copyBtn.classList.add('bg-emerald-600', 'text-white', 'border-emerald-500');
+            setTimeout(() => {
+                copyText.textContent = currentLang === 'en' ? 'Copy' : 'نسخ';
+                copyBtn.classList.remove('bg-emerald-600', 'text-white', 'border-emerald-500');
+            }, 2500);
+        }
+
+        // 1. Mobile Navigation Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // 2. Interactive Skills Pills
+        const skillPills = document.querySelectorAll('.skill-pill');
+        const skillDetailText = document.getElementById('skill-detail-text');
+
+        skillPills.forEach(pill => {
+            pill.addEventListener('click', () => {
+                skillPills.forEach(p => {
+                    p.classList.remove('active', 'bg-purple-600', 'text-white', 'border-purple-400', 'shadow-md');
+                    p.classList.add('bg-slate-900/90', 'text-slate-300', 'border-slate-700');
+                });
+                pill.classList.add('active', 'bg-purple-600', 'text-white', 'border-purple-400', 'shadow-md');
+                pill.classList.remove('bg-slate-900/90', 'text-slate-300', 'border-slate-700');
+                const skillKey = pill.getAttribute('data-skill-key');
+                skillDetailText.textContent = skillDescriptions[currentLang][skillKey] || pill.getAttribute('data-skill');
+            });
+        });
+
+        // 3. Portfolio Filter Tabs
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const portfolioItems = document.querySelectorAll('.portfolio-item');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => {
+                    b.classList.remove('active', 'bg-purple-600', 'text-white');
+                    b.classList.add('bg-slate-900', 'text-slate-300', 'border', 'border-slate-700');
+                });
+                btn.classList.add('active', 'bg-purple-600', 'text-white');
+                btn.classList.remove('bg-slate-900', 'text-slate-300', 'border', 'border-slate-700');
+
+                const filter = btn.getAttribute('data-filter');
+                portfolioItems.forEach(item => {
+                    if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                        item.classList.remove('hidden');
+                    } else {
+                        item.classList.add('hidden');
+                    }
+                });
+            });
+        });
+
+        // 3B. Testimonials Filter Tabs
+        const tFilterBtns = document.querySelectorAll('.tfilter-btn');
+        const testimonialCards = document.querySelectorAll('.testimonial-card');
+
+        tFilterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                tFilterBtns.forEach(b => {
+                    b.classList.remove('active', 'bg-purple-600', 'text-white');
+                    b.classList.add('bg-slate-900', 'text-slate-300', 'border', 'border-slate-700');
+                });
+                btn.classList.add('active', 'bg-purple-600', 'text-white');
+                btn.classList.remove('bg-slate-900', 'text-slate-300', 'border', 'border-slate-700');
+
+                const filter = btn.getAttribute('data-tfilter');
+                testimonialCards.forEach(card => {
+                    if (filter === 'all' || card.getAttribute('data-tcategory') === filter) {
+                        card.classList.remove('hidden');
+                    } else {
+                        card.classList.add('hidden');
+                    }
+                });
+            });
+        });
+
+        // 3C. Blog Page Category Filter Tabs
+        const bFilterBtns = document.querySelectorAll('.bfilter-btn');
+        const blogCards = document.querySelectorAll('.blog-card');
+
+        bFilterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                bFilterBtns.forEach(b => {
+                    b.classList.remove('active', 'bg-purple-600', 'text-white');
+                    b.classList.add('bg-slate-900', 'text-slate-300', 'border', 'border-slate-700');
+                });
+                btn.classList.add('active', 'bg-purple-600', 'text-white');
+                btn.classList.remove('bg-slate-900', 'text-slate-300', 'border', 'border-slate-700');
+
+                const filter = btn.getAttribute('data-bfilter');
+                blogCards.forEach(card => {
+                    if (filter === 'all' || card.getAttribute('data-bcategory') === filter) {
+                        card.classList.remove('hidden');
+                    } else {
+                        card.classList.add('hidden');
+                    }
+                });
+            });
+        });
+
+        // 4. Select Service Helper from Service Cards
+        function selectService(serviceName) {
+            const selectEl = document.getElementById('service-type');
+            for (let i = 0; i < selectEl.options.length; i++) {
+                if (selectEl.options[i].value === serviceName) {
+                    selectEl.selectedIndex = i;
+                    break;
+                }
+            }
+        }
+
+        // 5. Lead Generation Form Submission (Direct WhatsApp Integration + No alert() used)
+        const leadForm = document.getElementById('lead-form');
+        const formSuccess = document.getElementById('form-success');
+        const successMessageText = document.getElementById('success-message-text');
+        const directWaFallback = document.getElementById('direct-wa-fallback');
+
+        leadForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const name = document.getElementById('client-name').value.trim();
+            const phone = document.getElementById('client-phone').value.trim();
+            const service = document.getElementById('service-type').value;
+            const details = document.getElementById('project-details').value.trim();
+
+            const waMessage = `مرحباً مهندس أسامة الإمام،\nالاسم: ${name}\nرقم التواصل: ${phone}\nالخدمة المطلوبة: ${service}${details ? `\nتفاصيل المشروع: ${details}` : ''}`;
+            const waUrl = `https://wa.me/201272434128?text=${encodeURIComponent(waMessage)}`;
+
+            directWaFallback.href = waUrl;
+            if (currentLang === 'en') {
+                successMessageText.innerHTML = `Thank you, <strong>${name}</strong>. Your request for <strong>"${service}"</strong> is ready and opening WhatsApp to Eng. Osama El Emam (<span dir="ltr">+20 127 243 4128</span>).`;
+            } else {
+                successMessageText.innerHTML = `شكرًا لك يا <strong>${name}</strong>. تم تجهيز طلبك بخصوص خدمة <strong>"${service}"</strong> وجاري تحويلك إلى واتساب المهندس أسامة الإمام (<span dir="ltr">+20 127 243 4128</span>).`;
+            }
+            formSuccess.classList.remove('hidden');
+
+            window.open(waUrl, '_blank', 'noopener,noreferrer');
+            leadForm.reset();
+        });
+
+        // 6. Case Studies & Blog Articles Modal Data (Updated with All 7 Real Works)
+        const caseStudiesData = [
+            {
+                badge: 'تصميم وتطوير متاجر إلكترونية • السعودية',
+                title: 'متجر إلكتروني متكامل للأجهزة الذكية واللابتوبات',
+                image: 'bc2c8643-6884-4a65-b640-aa5a1065940f.jpg',
+                challenge: 'الحاجة إلى واجهة متجر إلكتروني حديثة تعرض مئات المنتجات التقنية (هواتف ذكية، لابتوبات، سماعات، وساعات ذكية) بشكل منظم وسريع التحميل مع إبراز عروض التقسيط.',
+                solution: 'تصميم وتطوير واجهة متجاوبة بالكامل مع تقسيم واضح للأقسام الأكثر مبيعًا والعروض الحصرية، وتحسين بنية الصفحات لمحركات البحث (SEO) لتصدر موديلات الأجهزة.',
+                results: ['تجربة تصفح سريعة وسلسة على الجوال وسطح المكتب.', 'زيادة معدل إتمام الطلبات بفضل إبراز خيارات التقسيط والضمان.', 'تهيئة كاملة لصفحات المنتجات والأقسام للظهور في نتائج بحث جوجل.']
+            },
+            {
+                badge: 'تطوير متاجر رقمية • تسليم فوري',
+                title: 'متجر إلكتروني لمنتجات الألعاب الرقمية وبطاقات الشحن V-Bucks',
+                image: '882ffaf2-e762-4763-97f4-6708549a70d7.jpg',
+                challenge: 'بناء منصة رقمية موثوقة وسريعة لبيع بطاقات الشحن وحسابات الألعاب النادرة مع عرض الباقات والخصومات بطريقة جاذبة لفئة اللاعبين.',
+                solution: 'تطوير متجر إلكتروني مخصص بتصميم عصري يبرز الباقات الأكثر مبيعًا وشارات الأمان والتسليم الفوري خلال 5 دقائق مع دعم كامل للدفع والتقسيط.',
+                results: ['تصميم متجاوب بالكامل يلائم جمهور الألعاب عبر الهواتف.', 'رفع ثقة العملاء ومعدل تكرار الشراء بفضل وضوح الباقات والضمان.', 'سرعة تحميل فائقة وتهيئة قوية للكلمات المفتاحية الخاصة ببطاقات الشحن.']
+            },
+            {
+                badge: 'نتائج حملات SEO • Google Search Console',
+                title: 'تضاعف الزيارات العضوية ومرات الظهور في نتائج بحث جوجل',
+                image: '208b79ab-7a55-41ea-a729-b54fc6c53043.jpg',
+                challenge: 'ضعف الظهور العضوي في محركات البحث والاعتماد شبه الكلي على الإعلانات الممولة مع وجود أخطاء تقنية تعيق أرشفة الصفحات.',
+                solution: 'تنفيذ خطة SEO شاملة تضمنت إصلاح الأخطاء التقنية، تحسين سرعة الموقع (Core Web Vitals)، وبناء محتوى مستهدف للكلمات المفتاحية ذات نية الشراء العالية.',
+                results: ['الوصول إلى أكثر من 1.67 مليون مرة ظهور في نتائج البحث.', 'نمو مستمر ومتصاعد في النقرات العضوية المجانية والزيارات المستهدفة.', 'تصدر الصفحات الأولى لعشرات الكلمات المفتاحية التنافسية في الخليج.']
+            },
+            {
+                badge: 'تصميم وتطوير متاجر فاخرة • السعودية',
+                title: 'متجر إكسير (Elixir) للعود والتمور والهدايا الفاخرة',
+                image: '828166e1-917b-42c5-87bb-0913bfc07e64.jpg',
+                challenge: 'تقديم تجربة تسوق إلكترونية فاخرة تعكس الأصالة والهوية العربية لمنتجات العود والتمور وصناديق الهدايا المناسبة للمناسبات الوطنية.',
+                solution: 'تصميم واجهة متجر راقية بألوان دافئة وهوية بصرية متكاملة، مع تنظيم التصنيفات والهدايا وتهيئة الصفحات للظهور في المواسم والعروض الكبرى.',
+                results: ['واجهة تسوق عربية أصيلة ترفع من قيمة العلامة التجارية.', 'سهولة استعراض البوكسات والهدايا وإتمام الطلب في خطوات بسيطة.', 'تهيئة تقنية كاملة للأرشفة والظهور في الكلمات المفتاحية الموسمية.']
+            },
+            {
+                badge: 'تخصيص متاجر سلة + SEO • السعودية',
+                title: 'متجر عطور عربية وفرنسية فاخرة على منصة سلة',
+                image: '2b51ed76-21e4-42eb-b8e9-9a748ff4d4f7.jpg',
+                challenge: 'ارتفاع المنافسة في قطاع العطور الإلكترونية والحاجة لتمييز أقسام العطور العربية والفرنسية ودهن العود مع تحسين ظهور المنتجات في جوجل.',
+                solution: 'تخصيص تصميم المتجر على منصة سلة وإبراز العروض الخاصة وباقات العود والمسك، مع إعادة هيكلة عناوين وأوصاف المنتجات وفق معايير السيو.',
+                results: ['رفع معدل التحويل بفضل وضوح العروض والضمان الذهبي.', 'تحسين ترتيب صفحات العطور والماركات في نتائج البحث العضوية.', 'تجربة تصفح سلسة وسريعة عبر الجوال لكافة الأقسام.']
+            },
+            {
+                badge: 'تصميم وتطوير متاجر الأزياء • متوافق مع الجوال',
+                title: 'متجر "ذا بيرل" (The Pearl) للأزياء والعبايات الراقية',
+                image: '3e5af54e-6d60-48a6-835c-3750cb6be8ee.jpg',
+                challenge: 'إنشاء واجهة متجر عصرية تعبر عن الأناقة والرقي وتتيح للعميلات استعراض أحدث موديلات العبايات والتصنيفات بوضوح تام على الجوال.',
+                solution: 'تصميم متجر متكامل بهوية بصرية ناعمة وأنيقة، مع تنظيم الأقسام الأكثر مبيعًا وتسهيل الوصول للمقاسات والتفاصيل وإتمام الشراء بسرعة.',
+                results: ['تصميم جذاب ومتوافق 100% مع شاشات الهواتف الذكية.', 'تقليل معدل الارتداد وزيادة مدة بقاء الزائر داخل المتجر.', 'بنية نظيفة وصديقة لمحركات البحث تسهل أرشفة الموديلات الجديدة.']
+            },
+            {
+                badge: 'تطوير منصات التجارة الإلكترونية • ماركات عالمية',
+                title: 'منصة التجارة الإلكترونية "Brandfull" للماركات العالمية',
+                image: '1bb3b54d-a235-4b8c-825b-f4e833711af3.jpg',
+                challenge: 'تطوير منصة متكاملة لبيع وشراء الماركات العالمية الفاخرة تتطلب عرض العلامات التجارية بوضوح، وإبراز ميزة فحص الأصالة، وتوفير خيارات الدفع بالتقسيط.',
+                solution: 'بناء واجهة منصة احترافية تدعم تصفح الماركات والتصنيفات والعروض الأسبوعية، مع دمج بوابات الدفع والتقسيط (Tabby) وتهيئة المنصة تقنيًا للسيو.',
+                results: ['واجهة احترافية تعزز ثقة المشتري بفضل نظام فحص الأصالة.', 'تكامل سلس مع حلول الدفع بالتقسيط لزيادة متوسط قيمة السلة.', 'أداء تقني عالي السرعة وقابل للتوسع لاستيعاب آلاف المنتجات.']
+            }
+        ];
+
+        const blogArticlesData = [
+            {
+                badge: 'استراتيجيات SEO',
+                title: 'كيف تتصدر نتائج البحث في السوق السعودي؟ دليل عملي لعام 2026',
+                content: `
+                    <p>يتميز السوق السعودي بقدرة شرائية عالية وتنافس رقمي متسارع، مما يجعل الظهور في الصفحة الأولى لجوجل استثمارًا طويل الأمد لا غنى عنه لأي مشروع أو متجر إلكتروني.</p>
+                    <h4 class="text-white font-bold text-lg mt-4">1. فهم نية البحث المحلية (Local Search Intent)</h4>
+                    <p>المستخدم في الرياض أو جدة يبحث بصيغ محددة تختلف عن غيرها. يجب بناء محتوى وصفحات هبوط تخاطب اللهجة والاهتمامات المحلية بدقة.</p>
+                    <h4 class="text-white font-bold text-lg mt-4">2. تجربة المستخدم وسرعة الجوال</h4>
+                    <p>أكثر من 85% من عمليات البحث في السعودية تتم عبر الهواتف الذكية؛ لذا فإن توافق موقعك وسرعته على الجوال هما المفتاح الأساسي للتصدر.</p>
+                    <h4 class="text-white font-bold text-lg mt-4">3. بناء السلطة والثقة (Authority & Backlinks)</h4>
+                    <p>الحصول على إشارات وروابط خلفية من مواقع ومنصات عربية وخليجية موثوقة يعزز من مصداقية موقعك أمام خوارزميات جوجل.</p>
+                `
+            },
+            {
+                badge: 'السيو التقني والبرمجة',
+                title: 'أهمية سرعة الموقع Core Web Vitals في ترتيب جوجل وزيادة المبيعات',
+                content: `
+                    <p>لم تعد سرعة الموقع مجرد رفاهية تقنية، بل أصبحت عامل تصنيف رسمي ومباشر في خوارزميات جوجل، وعنصرًا حاسمًا في قرار الشراء لدى الزائر.</p>
+                    <h4 class="text-white font-bold text-lg mt-4">ما هي مؤشرات Core Web Vitals؟</h4>
+                    <p>تقيس هذه المؤشرات سرعة تحميل أكبر عنصر مرئي (LCP)، وسرعة استجابة الصفحة لتفاعل المستخدم (INP)، والاستقرار البصري للعناصر أثناء التحميل (CLS).</p>
+                    <h4 class="text-white font-bold text-lg mt-4">كيف نعالج بطء المواقع برمجيًا؟</h4>
+                    <p>من خلال ضغط الصور بصيغ حديثة مثل WebP، وتقليل ملفات JavaScript غير الضرورية، وتفعيل التخزين المؤقت (Caching)، واختيار استضافة سريعة قريبة من جمهورك.</p>
+                `
+            },
+            {
+                badge: 'التجارة الإلكترونية',
+                title: 'استراتيجيات السيو للمتاجر الإلكترونية (سلة وووردبريس) لمضاعفة الأرباح',
+                content: `
+                    <p>الاعتماد الكلي على الإعلانات الممولة يلتهم هامش الربح مع مرور الوقت. هنا يأتي دور السيو كقناة مبيعات مستدامة تجلب لك عملاء يبحثون عن منتجاتك بالفعل.</p>
+                    <h4 class="text-white font-bold text-lg mt-4">تحسين صفحات الأقسام والمنتجات</h4>
+                    <p>كتابة أوصاف فريدة وجذابة لكل منتج وقسم بدلاً من نسخ الأوصاف الجاهزة، مع تضمين الكلمات المفتاحية التي يبحث بها المشتري.</p>
+                    <h4 class="text-white font-bold text-lg mt-4">الربط الداخلي والمدونة الداعمة</h4>
+                    <p>إنشاء مقالات مقارنة وأدلة شراء داخل مدونة المتجر وربطها مباشرة بصفحات المنتجات لرفع قوة الصفحات وزيادة معدل التحويل.</p>
+                `
+            },
+            {
+                badge: 'البيانات المنظمة Schema',
+                title: 'كيف تضاعف نسبة النقر CTR باستخدام البيانات المنظمة Schema Markup؟',
+                content: `
+                    <p>الظهور في الصفحة الأولى خطوة رائعة، لكن إقناع الباحث بالنقر على رابط موقعك بدلًا من المنافسين هو ما يصنع الفارق الحقيقي في الزيارات.</p>
+                    <h4 class="text-white font-bold text-lg mt-4">ما هي فوائد Schema Markup للمتاجر والمواقع؟</h4>
+                    <p>تساعد البيانات المنظمة محركات البحث على فهم نوع المحتوى بدقة، مما يتيح عرض تقييمات النجوم، سعر المنتج، وحالة التوفر مباشرة تحت عنوان موقعك في جوجل.</p>
+                    <h4 class="text-white font-bold text-lg mt-4">أهم الأنواع التي نطبقها لعملائنا</h4>
+                    <p>نحرص على برمجة أكواد JSON-LD نظيفة تشمل Product Schema للمتاجر، وFAQ Schema لصفحات الخدمات، وLocalBusiness Schema لتعزيز الظهور المحلي.</p>
+                `
+            }
+        ];
+
+        const contentModal = document.getElementById('content-modal');
+        const modalBody = document.getElementById('modal-body');
+        const closeModalBtn = document.getElementById('close-modal-btn');
+
+        function openCaseModal(index) {
+            const data = caseStudiesData[index];
+            modalBody.innerHTML = `
+                <span class="inline-block px-3 py-1 rounded-full bg-purple-500/20 text-purple-300 text-xs font-bold">${data.badge}</span>
+                <h3 class="text-xl sm:text-2xl font-black text-white">${data.title}</h3>
+                
+                <!-- Full Uncropped Preview Image -->
+                <div class="rounded-2xl overflow-hidden bg-[#132232] border border-slate-700/80 p-2">
+                    <img 
+                        src="${data.image}" 
+                        alt="${data.title}" 
+                        onerror="this.onerror=null; this.src='https://placehold.co/900x650/0f172a/38bdf8?text=Osama+El+Emam+Work';"
+                        class="w-full h-auto max-h-[65vh] object-contain mx-auto rounded-xl"
+                    >
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-3 text-sm font-tajawal text-slate-300">
+                    <div class="p-4 rounded-2xl bg-slate-900/90 border border-slate-800">
+                        <strong class="text-rose-400 block mb-1">الهدف والتحدي:</strong>
+                        <p>${data.challenge}</p>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-slate-900/90 border border-slate-800">
+                        <strong class="text-cyan-400 block mb-1">التنفيذ والحل التقني:</strong>
+                        <p>${data.solution}</p>
+                    </div>
+                </div>
+
+                <div class="p-4 rounded-2xl bg-emerald-950/40 border border-emerald-500/30 text-sm font-tajawal">
+                    <strong class="text-emerald-400 block mb-2">أبرز المميزات والنتائج:</strong>
+                    <ul class="space-y-1.5 list-disc list-inside text-slate-200">
+                        ${data.results.map(r => `<li>${r}</li>`).join('')}
+                    </ul>
+                </div>
+
+                <div class="pt-2">
+                    <a href="https://wa.me/201272434128?text=${encodeURIComponent('مرحباً مهندس أسامة، أعجبني مشروع: ' + data.title + ' وأرغب في تنفيذ مشروع مماثل')}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 w-full py-3.5 rounded-xl bg-gradient-to-r from-purple-600 to-blue-600 hover:opacity-95 text-white font-bold transition shadow-lg">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                        <span>اطلب مشروعًا أو نتائج مماثلة عبر واتساب</span>
+                    </a>
+                </div>
+            `;
+            contentModal.classList.remove('hidden');
+        }
+
+        function openBlogModal(index) {
+            const article = blogArticlesData[index];
+            modalBody.innerHTML = `
+                <span class="inline-block px-3 py-1 rounded-full bg-cyan-500/20 text-cyan-300 text-xs font-bold">${article.badge}</span>
+                <h3 class="text-2xl font-black text-white leading-snug">${article.title}</h3>
+                <div class="space-y-3 text-sm sm:text-base font-tajawal text-slate-300 leading-relaxed pt-2">
+                    ${article.content}
+                </div>
+                <div class="pt-4 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4">
+                    <span class="text-xs text-slate-400">بقلم: المهندس أسامة الإمام - خبير البرمجة والسيو</span>
+                    <a href="#contact" onclick="closeModal(); showMainView('contact');" class="px-5 py-2.5 rounded-xl bg-purple-600 hover:bg-purple-500 text-white font-bold text-sm transition">
+                        احجز استشارة لموقعك
+                    </a>
+                </div>
+            `;
+            contentModal.classList.remove('hidden');
+        }
+
+        function closeModal() {
+            contentModal.classList.add('hidden');
+        }
+
+        closeModalBtn.addEventListener('click', closeModal);
+        contentModal.addEventListener('click', (e) => {
+            if (e.target === contentModal) {
+                closeModal();
+            }
+        });
+    </script>
+</body>
+</html>
