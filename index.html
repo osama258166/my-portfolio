@@ -1991,3 +1991,62 @@
     </script>
 </body>
 </html>
+
+<style>
+  .wa-shake-btn {
+    position: fixed;
+    bottom: 24px;
+    left: 24px;
+    width: 60px;
+    height: 60px;
+    background-color: #25d366;
+    color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-family: sans-serif;
+    font-weight: bold;
+    font-size: 13px;
+    box-shadow: 0 6px 20px rgba(37, 211, 102, 0.45);
+    z-index: 9999;
+    animation: wa-shake 2.4s ease-in-out infinite;
+  }
+
+  .wa-shake-btn:hover {
+    animation-play-state: paused;
+    transform: scale(1.08);
+  }
+
+  @keyframes wa-shake {
+    0%, 75%, 100% {
+      transform: translateX(0) rotate(0deg);
+    }
+    78% {
+      transform: translateX(-4px) rotate(-6deg);
+    }
+    82% {
+      transform: translateX(4px) rotate(6deg);
+    }
+    86% {
+      transform: translateX(-4px) rotate(-4deg);
+    }
+    90% {
+      transform: translateX(4px) rotate(4deg);
+    }
+    94% {
+      transform: translateX(-2px) rotate(-2deg);
+    }
+  }
+</style>
+
+<a
+  href="https://wa.me/201272434128?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D9%84%D8%AF%D9%8A%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1"
+  target="_blank"
+  rel="noopener noreferrer"
+  class="wa-shake-btn"
+  aria-label="تواصل معنا عبر واتساب"
+>
+  WA
+</a>
