@@ -1,463 +1,4 @@
-<div class="os-abovehdr-bar" id="os-abovehdr-bar" role="region" aria-label="شريط العروض العلوي">
-  <div class="os-abovehdr-inner">
-    <!-- عداد المشاهدين المتحرك -->
-    <div class="os-abovehdr-live">
-      <span class="os-abovehdr-dot"></span>
-      <span>
-        <strong id="os-abovehdr-viewers">50</strong> يشاهدون المتجر الآن
-      </span>
-    </div>
 
-    <span class="os-abovehdr-sep" aria-hidden="true">|</span>
-
-    <!-- زر خصم الباقات -->
-    <button
-      type="button"
-      class="os-abovehdr-cta"
-      id="os-abovehdr-open-btn"
-      aria-haspopup="dialog"
-      aria-controls="os-abovehdr-modal"
-    >
-      <span class="os-abovehdr-shine"></span>
-      <span class="os-abovehdr-bolt">⚡</span>
-      <span>اضغط واحصل على خصم الباقات</span>
-      <span class="os-abovehdr-tag">عرض خاص</span>
-    </button>
-  </div>
-</div>
-
-<!-- النافذة المنبثقة لكود الخصم -->
-<div
-  class="os-abovehdr-backdrop"
-  id="os-abovehdr-modal"
-  role="dialog"
-  aria-modal="true"
-  aria-labelledby="os-abovehdr-title"
-  hidden
->
-  <div class="os-abovehdr-card">
-    <button
-      type="button"
-      class="os-abovehdr-close"
-      id="os-abovehdr-close-btn"
-      aria-label="إغلاق النافذة"
-    >
-      ✕
-    </button>
-
-    <div class="os-abovehdr-badge">خصم الباقات الحصري</div>
-    <h3 class="os-abovehdr-title" id="os-abovehdr-title">احصل على خصم الباقات الآن</h3>
-    <p class="os-abovehdr-desc">
-      انسخ كود الخصم التالي وطبّقه عند إتمام الطلب للاستفادة من خصم الباقات:
-    </p>
-
-    <div class="os-abovehdr-code-box">
-      <span class="os-abovehdr-code" id="os-abovehdr-coupon">BUNDLE20</span>
-      <button type="button" class="os-abovehdr-copy" id="os-abovehdr-copy-btn">
-        نسخ الكود
-      </button>
-    </div>
-
-    <div class="os-abovehdr-msg" id="os-abovehdr-msg" aria-live="polite"></div>
-  </div>
-</div>
-
-<style>
-  .os-abovehdr-bar {
-    position: relative;
-    width: 100%;
-    z-index: 999999;
-    background: linear-gradient(90deg, #0b1024 0%, #172047 50%, #0b1024 100%);
-    color: #ffffff;
-    border-bottom: 1.5px solid rgba(139, 92, 246, 0.55);
-    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.22);
-    padding: 10px 16px;
-    font-family: inherit;
-    box-sizing: border-box;
-  }
-
-  .os-abovehdr-inner {
-    max-width: 1280px;
-    margin: 0 auto;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 14px;
-  }
-
-  .os-abovehdr-live {
-    display: inline-flex;
-    align-items: center;
-    gap: 9px;
-    font-size: 16px;
-    font-weight: 600;
-    animation: osHdrPulse 3s ease-in-out infinite;
-  }
-
-  .os-abovehdr-live strong {
-    font-size: 18px;
-    font-weight: 800;
-    color: #7dd3fc;
-    margin-inline-end: 3px;
-  }
-
-  .os-abovehdr-dot {
-    width: 11px;
-    height: 11px;
-    border-radius: 50%;
-    background: #22c55e;
-    flex-shrink: 0;
-    box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.75);
-    animation: osHdrDotRing 1.8s infinite;
-  }
-
-  .os-abovehdr-sep {
-    color: rgba(255, 255, 255, 0.25);
-    font-size: 18px;
-    user-select: none;
-  }
-
-  .os-abovehdr-cta {
-    position: relative;
-    overflow: hidden;
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    padding: 9px 18px;
-    border: none;
-    border-radius: 11px;
-    cursor: pointer;
-    background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 60%, #2563eb 100%);
-    color: #ffffff;
-    font-family: inherit;
-    font-size: 15.5px;
-    font-weight: 700;
-    box-shadow: 0 6px 18px rgba(124, 58, 237, 0.35);
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-  }
-
-  .os-abovehdr-cta:hover {
-    transform: translateY(-1px) scale(1.02);
-    box-shadow: 0 8px 22px rgba(124, 58, 237, 0.48);
-  }
-
-  .os-abovehdr-shine {
-    position: absolute;
-    top: 0;
-    left: -120%;
-    width: 65%;
-    height: 100%;
-    background: linear-gradient(
-      90deg,
-      transparent,
-      rgba(255, 255, 255, 0.35),
-      transparent
-    );
-    transform: skewX(-20deg);
-    animation: osHdrShine 3.2s infinite;
-    pointer-events: none;
-  }
-
-  .os-abovehdr-bolt {
-    font-size: 17px;
-    animation: osHdrBolt 1.7s ease-in-out infinite;
-  }
-
-  .os-abovehdr-tag {
-    background: rgba(255, 255, 255, 0.18);
-    padding: 3px 9px;
-    border-radius: 999px;
-    font-size: 12px;
-    font-weight: 700;
-  }
-
-  /* النافذة المنبثقة */
-  .os-abovehdr-backdrop {
-    position: fixed !important;
-    inset: 0 !important;
-    z-index: 2147483647 !important;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 18px;
-    background: rgba(9, 13, 26, 0.72);
-    backdrop-filter: blur(4px);
-  }
-
-  .os-abovehdr-backdrop[hidden] {
-    display: none !important;
-  }
-
-  .os-abovehdr-card {
-    position: relative;
-    width: 100%;
-    max-width: 410px;
-    background: #12172e;
-    color: #ffffff;
-    border: 1.5px solid rgba(139, 92, 246, 0.5);
-    border-radius: 18px;
-    padding: 26px 22px;
-    text-align: center;
-    box-shadow: 0 22px 55px rgba(0, 0, 0, 0.5);
-    animation: osHdrPopIn 0.2s ease-out;
-  }
-
-  .os-abovehdr-close {
-    position: absolute;
-    top: 14px;
-    left: 14px;
-    width: 34px;
-    height: 34px;
-    border: none;
-    border-radius: 50%;
-    background: rgba(255, 255, 255, 0.12);
-    color: #ffffff;
-    font-size: 16px;
-    cursor: pointer;
-    line-height: 1;
-  }
-
-  .os-abovehdr-close:hover {
-    background: rgba(239, 68, 68, 0.85);
-  }
-
-  .os-abovehdr-badge {
-    display: inline-block;
-    padding: 5px 12px;
-    border-radius: 999px;
-    background: rgba(124, 58, 237, 0.25);
-    color: #c4b5fd;
-    font-size: 13px;
-    font-weight: 700;
-    margin-bottom: 10px;
-  }
-
-  .os-abovehdr-title {
-    margin: 0 0 8px;
-    font-size: 20px;
-    font-weight: 800;
-  }
-
-  .os-abovehdr-desc {
-    margin: 0 0 18px;
-    font-size: 14px;
-    line-height: 1.6;
-    color: #cbd5e1;
-  }
-
-  .os-abovehdr-code-box {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-    padding: 10px 12px;
-    border-radius: 12px;
-    background: #0a0e1d;
-    border: 1.5px dashed rgba(56, 189, 248, 0.65);
-  }
-
-  .os-abovehdr-code {
-    font-family: monospace;
-    font-size: 18px;
-    font-weight: 800;
-    letter-spacing: 1.5px;
-    color: #7dd3fc;
-    padding-inline-start: 6px;
-  }
-
-  .os-abovehdr-copy {
-    border: none;
-    border-radius: 9px;
-    padding: 9px 16px;
-    background: #22c55e;
-    color: #06210f;
-    font-family: inherit;
-    font-size: 14px;
-    font-weight: 800;
-    cursor: pointer;
-  }
-
-  .os-abovehdr-copy:hover {
-    background: #4ade80;
-  }
-
-  .os-abovehdr-msg {
-    min-height: 22px;
-    margin-top: 10px;
-    font-size: 13px;
-    font-weight: 700;
-    color: #4ade80;
-  }
-
-  @keyframes osHdrDotRing {
-    0% {
-      box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.75);
-    }
-    70% {
-      box-shadow: 0 0 0 9px rgba(34, 197, 94, 0);
-    }
-    100% {
-      box-shadow: 0 0 0 0 rgba(34, 197, 94, 0);
-    }
-  }
-
-  @keyframes osHdrPulse {
-    0%, 100% {
-      transform: scale(1);
-    }
-    50% {
-      transform: scale(1.015);
-    }
-  }
-
-  @keyframes osHdrShine {
-    0% {
-      left: -120%;
-    }
-    55%, 100% {
-      left: 150%;
-    }
-  }
-
-  @keyframes osHdrBolt {
-    0%, 100% {
-      transform: rotate(0deg) scale(1);
-    }
-    50% {
-      transform: rotate(-10deg) scale(1.12);
-    }
-  }
-
-  @keyframes osHdrPopIn {
-    from {
-      opacity: 0;
-      transform: scale(0.92);
-    }
-    to {
-      opacity: 1;
-      transform: scale(1);
-    }
-  }
-
-  @media (max-width: 680px) {
-    .os-abovehdr-sep {
-      display: none;
-    }
-    .os-abovehdr-inner {
-      gap: 8px;
-    }
-    .os-abovehdr-live {
-      font-size: 14px;
-    }
-    .os-abovehdr-live strong {
-      font-size: 15.5px;
-    }
-    .os-abovehdr-cta {
-      font-size: 13.5px;
-      padding: 8px 13px;
-    }
-  }
-</style>
-
-<script>
-  (function () {
-    const barEl = document.getElementById("os-abovehdr-bar");
-    const modal = document.getElementById("os-abovehdr-modal");
-    const viewersEl = document.getElementById("os-abovehdr-viewers");
-    const openBtn = document.getElementById("os-abovehdr-open-btn");
-    const closeBtn = document.getElementById("os-abovehdr-close-btn");
-    const copyBtn = document.getElementById("os-abovehdr-copy-btn");
-    const couponEl = document.getElementById("os-abovehdr-coupon");
-    const msgEl = document.getElementById("os-abovehdr-msg");
-
-    function placeAboveHeader() {
-      if (!document.body || !barEl) return;
-
-      if (barEl.parentElement !== document.body) {
-        document.body.insertBefore(barEl, document.body.firstChild);
-      }
-      if (modal && modal.parentElement !== document.body) {
-        document.body.appendChild(modal);
-      }
-
-      const barHeight = barEl.offsetHeight || 0;
-      const headers = document.querySelectorAll("header");
-      headers.forEach(function (hdr) {
-        if (hdr.contains(barEl)) return;
-        const style = window.getComputedStyle(hdr);
-        if (style.position === "fixed" || style.position === "sticky") {
-          hdr.style.top = barHeight + "px";
-        }
-      });
-    }
-
-    if (document.readyState === "loading") {
-      document.addEventListener("DOMContentLoaded", placeAboveHeader);
-    } else {
-      placeAboveHeader();
-    }
-    window.addEventListener("resize", placeAboveHeader);
-
-    if (viewersEl) {
-      let current = 50;
-      setInterval(function () {
-        const delta = Math.floor(Math.random() * 5) - 2;
-        current = Math.max(28, Math.min(90, current + delta));
-        viewersEl.textContent = current;
-      }, 4500);
-    }
-
-    if (!openBtn || !modal || !closeBtn || !copyBtn || !couponEl) return;
-
-    function openModal() {
-      modal.hidden = false;
-      if (msgEl) msgEl.textContent = "";
-    }
-
-    function closeModal() {
-      modal.hidden = true;
-    }
-
-    openBtn.addEventListener("click", openModal);
-    closeBtn.addEventListener("click", closeModal);
-
-    modal.addEventListener("click", function (e) {
-      if (e.target === modal) closeModal();
-    });
-
-    document.addEventListener("keydown", function (e) {
-      if (e.key === "Escape" && !modal.hidden) closeModal();
-    });
-
-    copyBtn.addEventListener("click", function () {
-      const code = couponEl.textContent.trim();
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(code).then(function () {
-          if (msgEl) msgEl.textContent = "تم نسخ كود الخصم بنجاح ✓";
-        }).catch(function () {
-          fallbackCopy(code);
-        });
-      } else {
-        fallbackCopy(code);
-      }
-    });
-
-    function fallbackCopy(code) {
-      const temp = document.createElement("textarea");
-      temp.value = code;
-      document.body.appendChild(temp);
-      temp.select();
-      try {
-        document.execCommand("copy");
-        if (msgEl) msgEl.textContent = "تم نسخ كود الخصم بنجاح ✓";
-      } catch (err) {
-        if (msgEl) msgEl.textContent = "انسخ الكود يدويًا: " + code;
-      }
-      document.body.removeChild(temp);
-    }
-  })();
-</script>
 <!DOCTYPE html>
 <html lang="ar" dir="rtl" class="scroll-smooth">
 <head>
@@ -2451,3 +1992,463 @@
     </script>
 </body>
 </html>
+<div class="os-abovehdr-bar" id="os-abovehdr-bar" role="region" aria-label="شريط العروض العلوي">
+  <div class="os-abovehdr-inner">
+    <!-- عداد المشاهدين المتحرك -->
+    <div class="os-abovehdr-live">
+      <span class="os-abovehdr-dot"></span>
+      <span>
+        <strong id="os-abovehdr-viewers">50</strong> يشاهدون المتجر الآن
+      </span>
+    </div>
+
+    <span class="os-abovehdr-sep" aria-hidden="true">|</span>
+
+    <!-- زر خصم الباقات -->
+    <button
+      type="button"
+      class="os-abovehdr-cta"
+      id="os-abovehdr-open-btn"
+      aria-haspopup="dialog"
+      aria-controls="os-abovehdr-modal"
+    >
+      <span class="os-abovehdr-shine"></span>
+      <span class="os-abovehdr-bolt">⚡</span>
+      <span>اضغط واحصل على خصم الباقات</span>
+      <span class="os-abovehdr-tag">عرض خاص</span>
+    </button>
+  </div>
+</div>
+
+<!-- النافذة المنبثقة لكود الخصم -->
+<div
+  class="os-abovehdr-backdrop"
+  id="os-abovehdr-modal"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="os-abovehdr-title"
+  hidden
+>
+  <div class="os-abovehdr-card">
+    <button
+      type="button"
+      class="os-abovehdr-close"
+      id="os-abovehdr-close-btn"
+      aria-label="إغلاق النافذة"
+    >
+      ✕
+    </button>
+
+    <div class="os-abovehdr-badge">خصم الباقات الحصري</div>
+    <h3 class="os-abovehdr-title" id="os-abovehdr-title">احصل على خصم الباقات الآن</h3>
+    <p class="os-abovehdr-desc">
+      انسخ كود الخصم التالي وطبّقه عند إتمام الطلب للاستفادة من خصم الباقات:
+    </p>
+
+    <div class="os-abovehdr-code-box">
+      <span class="os-abovehdr-code" id="os-abovehdr-coupon">BUNDLE20</span>
+      <button type="button" class="os-abovehdr-copy" id="os-abovehdr-copy-btn">
+        نسخ الكود
+      </button>
+    </div>
+
+    <div class="os-abovehdr-msg" id="os-abovehdr-msg" aria-live="polite"></div>
+  </div>
+</div>
+
+<style>
+  .os-abovehdr-bar {
+    position: relative;
+    width: 100%;
+    z-index: 999999;
+    background: linear-gradient(90deg, #0b1024 0%, #172047 50%, #0b1024 100%);
+    color: #ffffff;
+    border-bottom: 1.5px solid rgba(139, 92, 246, 0.55);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.22);
+    padding: 10px 16px;
+    font-family: inherit;
+    box-sizing: border-box;
+  }
+
+  .os-abovehdr-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+
+  .os-abovehdr-live {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 16px;
+    font-weight: 600;
+    animation: osHdrPulse 3s ease-in-out infinite;
+  }
+
+  .os-abovehdr-live strong {
+    font-size: 18px;
+    font-weight: 800;
+    color: #7dd3fc;
+    margin-inline-end: 3px;
+  }
+
+  .os-abovehdr-dot {
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    background: #22c55e;
+    flex-shrink: 0;
+    box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.75);
+    animation: osHdrDotRing 1.8s infinite;
+  }
+
+  .os-abovehdr-sep {
+    color: rgba(255, 255, 255, 0.25);
+    font-size: 18px;
+    user-select: none;
+  }
+
+  .os-abovehdr-cta {
+    position: relative;
+    overflow: hidden;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 9px 18px;
+    border: none;
+    border-radius: 11px;
+    cursor: pointer;
+    background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 60%, #2563eb 100%);
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 15.5px;
+    font-weight: 700;
+    box-shadow: 0 6px 18px rgba(124, 58, 237, 0.35);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .os-abovehdr-cta:hover {
+    transform: translateY(-1px) scale(1.02);
+    box-shadow: 0 8px 22px rgba(124, 58, 237, 0.48);
+  }
+
+  .os-abovehdr-shine {
+    position: absolute;
+    top: 0;
+    left: -120%;
+    width: 65%;
+    height: 100%;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      rgba(255, 255, 255, 0.35),
+      transparent
+    );
+    transform: skewX(-20deg);
+    animation: osHdrShine 3.2s infinite;
+    pointer-events: none;
+  }
+
+  .os-abovehdr-bolt {
+    font-size: 17px;
+    animation: osHdrBolt 1.7s ease-in-out infinite;
+  }
+
+  .os-abovehdr-tag {
+    background: rgba(255, 255, 255, 0.18);
+    padding: 3px 9px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+  }
+
+  /* النافذة المنبثقة */
+  .os-abovehdr-backdrop {
+    position: fixed !important;
+    inset: 0 !important;
+    z-index: 2147483647 !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+    background: rgba(9, 13, 26, 0.72);
+    backdrop-filter: blur(4px);
+  }
+
+  .os-abovehdr-backdrop[hidden] {
+    display: none !important;
+  }
+
+  .os-abovehdr-card {
+    position: relative;
+    width: 100%;
+    max-width: 410px;
+    background: #12172e;
+    color: #ffffff;
+    border: 1.5px solid rgba(139, 92, 246, 0.5);
+    border-radius: 18px;
+    padding: 26px 22px;
+    text-align: center;
+    box-shadow: 0 22px 55px rgba(0, 0, 0, 0.5);
+    animation: osHdrPopIn 0.2s ease-out;
+  }
+
+  .os-abovehdr-close {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    width: 34px;
+    height: 34px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.12);
+    color: #ffffff;
+    font-size: 16px;
+    cursor: pointer;
+    line-height: 1;
+  }
+
+  .os-abovehdr-close:hover {
+    background: rgba(239, 68, 68, 0.85);
+  }
+
+  .os-abovehdr-badge {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 999px;
+    background: rgba(124, 58, 237, 0.25);
+    color: #c4b5fd;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+
+  .os-abovehdr-title {
+    margin: 0 0 8px;
+    font-size: 20px;
+    font-weight: 800;
+  }
+
+  .os-abovehdr-desc {
+    margin: 0 0 18px;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #cbd5e1;
+  }
+
+  .os-abovehdr-code-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 10px 12px;
+    border-radius: 12px;
+    background: #0a0e1d;
+    border: 1.5px dashed rgba(56, 189, 248, 0.65);
+  }
+
+  .os-abovehdr-code {
+    font-family: monospace;
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    color: #7dd3fc;
+    padding-inline-start: 6px;
+  }
+
+  .os-abovehdr-copy {
+    border: none;
+    border-radius: 9px;
+    padding: 9px 16px;
+    background: #22c55e;
+    color: #06210f;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 800;
+    cursor: pointer;
+  }
+
+  .os-abovehdr-copy:hover {
+    background: #4ade80;
+  }
+
+  .os-abovehdr-msg {
+    min-height: 22px;
+    margin-top: 10px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #4ade80;
+  }
+
+  @keyframes osHdrDotRing {
+    0% {
+      box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.75);
+    }
+    70% {
+      box-shadow: 0 0 0 9px rgba(34, 197, 94, 0);
+    }
+    100% {
+      box-shadow: 0 0 0 0 rgba(34, 197, 94, 0);
+    }
+  }
+
+  @keyframes osHdrPulse {
+    0%, 100% {
+      transform: scale(1);
+    }
+    50% {
+      transform: scale(1.015);
+    }
+  }
+
+  @keyframes osHdrShine {
+    0% {
+      left: -120%;
+    }
+    55%, 100% {
+      left: 150%;
+    }
+  }
+
+  @keyframes osHdrBolt {
+    0%, 100% {
+      transform: rotate(0deg) scale(1);
+    }
+    50% {
+      transform: rotate(-10deg) scale(1.12);
+    }
+  }
+
+  @keyframes osHdrPopIn {
+    from {
+      opacity: 0;
+      transform: scale(0.92);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  @media (max-width: 680px) {
+    .os-abovehdr-sep {
+      display: none;
+    }
+    .os-abovehdr-inner {
+      gap: 8px;
+    }
+    .os-abovehdr-live {
+      font-size: 14px;
+    }
+    .os-abovehdr-live strong {
+      font-size: 15.5px;
+    }
+    .os-abovehdr-cta {
+      font-size: 13.5px;
+      padding: 8px 13px;
+    }
+  }
+</style>
+
+<script>
+  (function () {
+    const barEl = document.getElementById("os-abovehdr-bar");
+    const modal = document.getElementById("os-abovehdr-modal");
+    const viewersEl = document.getElementById("os-abovehdr-viewers");
+    const openBtn = document.getElementById("os-abovehdr-open-btn");
+    const closeBtn = document.getElementById("os-abovehdr-close-btn");
+    const copyBtn = document.getElementById("os-abovehdr-copy-btn");
+    const couponEl = document.getElementById("os-abovehdr-coupon");
+    const msgEl = document.getElementById("os-abovehdr-msg");
+
+    function placeAboveHeader() {
+      if (!document.body || !barEl) return;
+
+      if (barEl.parentElement !== document.body) {
+        document.body.insertBefore(barEl, document.body.firstChild);
+      }
+      if (modal && modal.parentElement !== document.body) {
+        document.body.appendChild(modal);
+      }
+
+      const barHeight = barEl.offsetHeight || 0;
+      const headers = document.querySelectorAll("header");
+      headers.forEach(function (hdr) {
+        if (hdr.contains(barEl)) return;
+        const style = window.getComputedStyle(hdr);
+        if (style.position === "fixed" || style.position === "sticky") {
+          hdr.style.top = barHeight + "px";
+        }
+      });
+    }
+
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", placeAboveHeader);
+    } else {
+      placeAboveHeader();
+    }
+    window.addEventListener("resize", placeAboveHeader);
+
+    if (viewersEl) {
+      let current = 50;
+      setInterval(function () {
+        const delta = Math.floor(Math.random() * 5) - 2;
+        current = Math.max(28, Math.min(90, current + delta));
+        viewersEl.textContent = current;
+      }, 4500);
+    }
+
+    if (!openBtn || !modal || !closeBtn || !copyBtn || !couponEl) return;
+
+    function openModal() {
+      modal.hidden = false;
+      if (msgEl) msgEl.textContent = "";
+    }
+
+    function closeModal() {
+      modal.hidden = true;
+    }
+
+    openBtn.addEventListener("click", openModal);
+    closeBtn.addEventListener("click", closeModal);
+
+    modal.addEventListener("click", function (e) {
+      if (e.target === modal) closeModal();
+    });
+
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && !modal.hidden) closeModal();
+    });
+
+    copyBtn.addEventListener("click", function () {
+      const code = couponEl.textContent.trim();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(code).then(function () {
+          if (msgEl) msgEl.textContent = "تم نسخ كود الخصم بنجاح ✓";
+        }).catch(function () {
+          fallbackCopy(code);
+        });
+      } else {
+        fallbackCopy(code);
+      }
+    });
+
+    function fallbackCopy(code) {
+      const temp = document.createElement("textarea");
+      temp.value = code;
+      document.body.appendChild(temp);
+      temp.select();
+      try {
+        document.execCommand("copy");
+        if (msgEl) msgEl.textContent = "تم نسخ كود الخصم بنجاح ✓";
+      } catch (err) {
+        if (msgEl) msgEl.textContent = "انسخ الكود يدويًا: " + code;
+      }
+      document.body.removeChild(temp);
+    }
+  })();
+</script>
