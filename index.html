@@ -1992,88 +1992,85 @@
 </body>
 </html>
 
-<div class="os-topfixed-bar" id="os-topfixed-bar" role="region" aria-label="شريط العروض العلوي">
-  <div class="os-topfixed-inner">
+<div class="os-topsec-bar" id="os-topsec-bar" role="region" aria-label="شريط العروض أعلى الأقسام">
+  <div class="os-topsec-inner">
     <!-- عداد المشاهدين المتحرك -->
-    <div class="os-topfixed-live">
-      <span class="os-topfixed-dot"></span>
+    <div class="os-topsec-live">
+      <span class="os-topsec-dot"></span>
       <span>
-        <strong id="os-topfixed-viewers">50</strong> يشاهدون المتجر الآن
+        <strong id="os-topsec-viewers">50</strong> يشاهدون المتجر الآن
       </span>
     </div>
 
-    <span class="os-topfixed-sep" aria-hidden="true">|</span>
+    <span class="os-topsec-sep" aria-hidden="true">|</span>
 
     <!-- زر خصم الباقات -->
     <button
       type="button"
-      class="os-topfixed-cta"
-      id="os-topfixed-open-btn"
+      class="os-topsec-cta"
+      id="os-topsec-open-btn"
       aria-haspopup="dialog"
-      aria-controls="os-topfixed-modal"
+      aria-controls="os-topsec-modal"
     >
-      <span class="os-topfixed-shine"></span>
-      <span class="os-topfixed-bolt">⚡</span>
+      <span class="os-topsec-shine"></span>
+      <span class="os-topsec-bolt">⚡</span>
       <span>اضغط واحصل على خصم الباقات</span>
-      <span class="os-topfixed-tag">عرض خاص</span>
+      <span class="os-topsec-tag">عرض خاص</span>
     </button>
   </div>
 </div>
 
 <!-- النافذة المنبثقة لكود الخصم -->
 <div
-  class="os-topfixed-backdrop"
-  id="os-topfixed-modal"
+  class="os-topsec-backdrop"
+  id="os-topsec-modal"
   role="dialog"
   aria-modal="true"
-  aria-labelledby="os-topfixed-title"
+  aria-labelledby="os-topsec-title"
   hidden
 >
-  <div class="os-topfixed-card">
+  <div class="os-topsec-card">
     <button
       type="button"
-      class="os-topfixed-close"
-      id="os-topfixed-close-btn"
+      class="os-topsec-close"
+      id="os-topsec-close-btn"
       aria-label="إغلاق النافذة"
     >
       ✕
     </button>
 
-    <div class="os-topfixed-badge">خصم الباقات الحصري</div>
-    <h3 class="os-topfixed-title" id="os-topfixed-title">احصل على خصم الباقات الآن</h3>
-    <p class="os-topfixed-desc">
+    <div class="os-topsec-badge">خصم الباقات الحصري</div>
+    <h3 class="os-topsec-title" id="os-topsec-title">احصل على خصم الباقات الآن</h3>
+    <p class="os-topsec-desc">
       انسخ كود الخصم التالي وطبّقه عند إتمام الطلب للاستفادة من خصم الباقات:
     </p>
 
-    <div class="os-topfixed-code-box">
-      <span class="os-topfixed-code" id="os-topfixed-coupon">BUNDLE20</span>
-      <button type="button" class="os-topfixed-copy" id="os-topfixed-copy-btn">
+    <div class="os-topsec-code-box">
+      <span class="os-topsec-code" id="os-topsec-coupon">lena258</span>
+      <button type="button" class="os-topsec-copy" id="os-topsec-copy-btn">
         نسخ الكود
       </button>
     </div>
 
-    <div class="os-topfixed-msg" id="os-topfixed-msg" aria-live="polite"></div>
+    <div class="os-topsec-msg" id="os-topsec-msg" aria-live="polite"></div>
   </div>
 </div>
 
 <style>
-  .os-topfixed-bar {
-    position: fixed !important;
-    top: 0 !important;
-    left: 0 !important;
-    right: 0 !important;
-    width: 100% !important;
-    z-index: 2147483647 !important;
+  .os-topsec-bar {
+    position: relative;
+    width: 100%;
+    z-index: 9999;
     background: linear-gradient(90deg, #0c1124 0%, #182147 50%, #0c1124 100%);
     color: #ffffff;
     border-bottom: 1.5px solid rgba(139, 92, 246, 0.55);
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.16);
     padding: 10px 16px;
     font-family: inherit;
     box-sizing: border-box;
   }
 
-  .os-topfixed-inner {
+  .os-topsec-inner {
     max-width: 1280px;
     margin: 0 auto;
     display: flex;
@@ -2083,39 +2080,39 @@
     gap: 14px;
   }
 
-  .os-topfixed-live {
+  .os-topsec-live {
     display: inline-flex;
     align-items: center;
     gap: 9px;
     font-size: 16px;
     font-weight: 600;
-    animation: osTopPulse 3s ease-in-out infinite;
+    animation: osSecPulse 3s ease-in-out infinite;
   }
 
-  .os-topfixed-live strong {
+  .os-topsec-live strong {
     font-size: 18px;
     font-weight: 800;
     color: #7dd3fc;
     margin-inline-end: 3px;
   }
 
-  .os-topfixed-dot {
+  .os-topsec-dot {
     width: 11px;
     height: 11px;
     border-radius: 50%;
     background: #22c55e;
     flex-shrink: 0;
     box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.75);
-    animation: osTopDotRing 1.8s infinite;
+    animation: osSecDotRing 1.8s infinite;
   }
 
-  .os-topfixed-sep {
+  .os-topsec-sep {
     color: rgba(255, 255, 255, 0.25);
     font-size: 18px;
     user-select: none;
   }
 
-  .os-topfixed-cta {
+  .os-topsec-cta {
     position: relative;
     overflow: hidden;
     display: inline-flex;
@@ -2134,12 +2131,12 @@
     transition: transform 0.2s ease, box-shadow 0.2s ease;
   }
 
-  .os-topfixed-cta:hover {
+  .os-topsec-cta:hover {
     transform: translateY(-1px) scale(1.02);
     box-shadow: 0 8px 22px rgba(124, 58, 237, 0.48);
   }
 
-  .os-topfixed-shine {
+  .os-topsec-shine {
     position: absolute;
     top: 0;
     left: -120%;
@@ -2152,16 +2149,16 @@
       transparent
     );
     transform: skewX(-20deg);
-    animation: osTopShine 3.2s infinite;
+    animation: osSecShine 3.2s infinite;
     pointer-events: none;
   }
 
-  .os-topfixed-bolt {
+  .os-topsec-bolt {
     font-size: 17px;
-    animation: osTopBolt 1.7s ease-in-out infinite;
+    animation: osSecBolt 1.7s ease-in-out infinite;
   }
 
-  .os-topfixed-tag {
+  .os-topsec-tag {
     background: rgba(255, 255, 255, 0.18);
     padding: 3px 9px;
     border-radius: 999px;
@@ -2170,7 +2167,7 @@
   }
 
   /* النافذة المنبثقة */
-  .os-topfixed-backdrop {
+  .os-topsec-backdrop {
     position: fixed !important;
     inset: 0 !important;
     z-index: 2147483647 !important;
@@ -2182,11 +2179,11 @@
     backdrop-filter: blur(4px);
   }
 
-  .os-topfixed-backdrop[hidden] {
+  .os-topsec-backdrop[hidden] {
     display: none !important;
   }
 
-  .os-topfixed-card {
+  .os-topsec-card {
     position: relative;
     width: 100%;
     max-width: 410px;
@@ -2197,10 +2194,10 @@
     padding: 26px 22px;
     text-align: center;
     box-shadow: 0 22px 55px rgba(0, 0, 0, 0.5);
-    animation: osTopPopIn 0.2s ease-out;
+    animation: osSecPopIn 0.2s ease-out;
   }
 
-  .os-topfixed-close {
+  .os-topsec-close {
     position: absolute;
     top: 14px;
     left: 14px;
@@ -2215,11 +2212,11 @@
     line-height: 1;
   }
 
-  .os-topfixed-close:hover {
+  .os-topsec-close:hover {
     background: rgba(239, 68, 68, 0.85);
   }
 
-  .os-topfixed-badge {
+  .os-topsec-badge {
     display: inline-block;
     padding: 5px 12px;
     border-radius: 999px;
@@ -2230,20 +2227,20 @@
     margin-bottom: 10px;
   }
 
-  .os-topfixed-title {
+  .os-topsec-title {
     margin: 0 0 8px;
     font-size: 20px;
     font-weight: 800;
   }
 
-  .os-topfixed-desc {
+  .os-topsec-desc {
     margin: 0 0 18px;
     font-size: 14px;
     line-height: 1.6;
     color: #cbd5e1;
   }
 
-  .os-topfixed-code-box {
+  .os-topsec-code-box {
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -2254,7 +2251,7 @@
     border: 1.5px dashed rgba(56, 189, 248, 0.65);
   }
 
-  .os-topfixed-code {
+  .os-topsec-code {
     font-family: monospace;
     font-size: 18px;
     font-weight: 800;
@@ -2263,7 +2260,7 @@
     padding-inline-start: 6px;
   }
 
-  .os-topfixed-copy {
+  .os-topsec-copy {
     border: none;
     border-radius: 9px;
     padding: 9px 16px;
@@ -2275,11 +2272,11 @@
     cursor: pointer;
   }
 
-  .os-topfixed-copy:hover {
+  .os-topsec-copy:hover {
     background: #4ade80;
   }
 
-  .os-topfixed-msg {
+  .os-topsec-msg {
     min-height: 22px;
     margin-top: 10px;
     font-size: 13px;
@@ -2287,7 +2284,7 @@
     color: #4ade80;
   }
 
-  @keyframes osTopDotRing {
+  @keyframes osSecDotRing {
     0% {
       box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.75);
     }
@@ -2299,7 +2296,7 @@
     }
   }
 
-  @keyframes osTopPulse {
+  @keyframes osSecPulse {
     0%, 100% {
       transform: scale(1);
     }
@@ -2308,7 +2305,7 @@
     }
   }
 
-  @keyframes osTopShine {
+  @keyframes osSecShine {
     0% {
       left: -120%;
     }
@@ -2317,7 +2314,7 @@
     }
   }
 
-  @keyframes osTopBolt {
+  @keyframes osSecBolt {
     0%, 100% {
       transform: rotate(0deg) scale(1);
     }
@@ -2326,7 +2323,7 @@
     }
   }
 
-  @keyframes osTopPopIn {
+  @keyframes osSecPopIn {
     from {
       opacity: 0;
       transform: scale(0.92);
@@ -2338,19 +2335,19 @@
   }
 
   @media (max-width: 680px) {
-    .os-topfixed-sep {
+    .os-topsec-sep {
       display: none;
     }
-    .os-topfixed-inner {
+    .os-topsec-inner {
       gap: 8px;
     }
-    .os-topfixed-live {
+    .os-topsec-live {
       font-size: 14px;
     }
-    .os-topfixed-live strong {
+    .os-topsec-live strong {
       font-size: 15.5px;
     }
-    .os-topfixed-cta {
+    .os-topsec-cta {
       font-size: 13.5px;
       padding: 8px 13px;
     }
@@ -2359,22 +2356,30 @@
 
 <script>
   (function () {
-    const barEl = document.getElementById("os-topfixed-bar");
-    const viewersEl = document.getElementById("os-topfixed-viewers");
-    const openBtn = document.getElementById("os-topfixed-open-btn");
-    const modal = document.getElementById("os-topfixed-modal");
-    const closeBtn = document.getElementById("os-topfixed-close-btn");
-    const copyBtn = document.getElementById("os-topfixed-copy-btn");
-    const couponEl = document.getElementById("os-topfixed-coupon");
-    const msgEl = document.getElementById("os-topfixed-msg");
+    const barEl = document.getElementById("os-topsec-bar");
+    const modal = document.getElementById("os-topsec-modal");
+    const viewersEl = document.getElementById("os-topsec-viewers");
+    const openBtn = document.getElementById("os-topsec-open-btn");
+    const closeBtn = document.getElementById("os-topsec-close-btn");
+    const copyBtn = document.getElementById("os-topsec-copy-btn");
+    const couponEl = document.getElementById("os-topsec-coupon");
+    const msgEl = document.getElementById("os-topsec-msg");
 
-    function syncTopOffset() {
-      if (!barEl || !document.body) return;
-      document.body.style.paddingTop = barEl.offsetHeight + "px";
+    function placeAboveSections() {
+      if (!document.body) return;
+      if (barEl && barEl.parentElement !== document.body) {
+        document.body.insertBefore(barEl, document.body.firstChild);
+      }
+      if (modal && modal.parentElement !== document.body) {
+        document.body.appendChild(modal);
+      }
     }
 
-    syncTopOffset();
-    window.addEventListener("resize", syncTopOffset);
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", placeAboveSections);
+    } else {
+      placeAboveSections();
+    }
 
     if (viewersEl) {
       let current = 50;
